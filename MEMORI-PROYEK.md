@@ -337,6 +337,8 @@ User memutuskan bikin **akun baru** (27 Nov 2026). Kerangka lengkap ada di **`SE
 - Musik Shorts: **Avner Kelmer – Sugar Cubes** (lucu-manis) sampai "Terkirim", sepi pas nunggu, **MooveKa** dari "Dia bales".
 - Hasil: `VIDEO/out/SULUNG-Ep09-musik-FINAL.mp4` dan `SULUNG-Ep09-tanpa-musik-FINAL.mp4`.
 
+**Backup GitHub (8 Des 2026):** proyek ini repo git, remote `origin` = `robbycn0707/Akun-Muriz` (private), branch `main`. Auto-push jalan lewat Stop hook global (`~/.claude/hooks/auto-push.ps1`) tiap Claude selesai jawab, cuma kalau ada file `.autopush` di root. **Nggak ikut di-push** (`.gitignore`): foto asli `KARAKTER/*.jpeg`, `SOUND/`, `REFERENSI/`, `BAHAN AUDIO/`, `VIDEO/node_modules/`, `VIDEO/out/`, semua mp3/mp4/wav/m4a. `BAHAN-CERITA/` (isinya pribadi) ikut ke repo private. `VIDEO/.git` bawaan Remotion (kosong) diganti nama jadi `VIDEO/.git-bawaan-remotion`. Riwayat kerja ringkas ada di `CATATAN.md`. Matiin auto-push: hapus `.autopush`.
+
 **Urutan kerja berikutnya:**
 1. User kirim **cerita mentah Episode 1** (anak pertama dari 5 cowok): momen yang paling diingat, kalimat orang tua yang nempel, kejadian lucu sama adik-adik, beban yang dirasain. Nama orang pakai nama samaran.
 2. Claude bikin naskah 45–90 detik dan storyboard, user setujui dulu
