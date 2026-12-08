@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Panduan Bahan Cerita @sudutpandang</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --kertas: #F4ECDD; --tinta: #2B2622; --pudar: #6B6058; --garis: #D9CCB6;
+    --sulung: #D9822B; --kata: #B8862F; --sudut: #3F6E8C; --renung: #2E3A5C; --pov: #C2524A;
+  }
+  * { box-sizing: border-box; }
+  html, body { background: var(--kertas); }
+  body {
+    margin: 0; color: var(--tinta);
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.5;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  h1, h2, h3 { line-height: 1.2; margin: 0; }
+  .halaman { width: 210mm; height: 297mm; padding: 15mm 16mm 12mm; overflow: hidden; page-break-after: always; position: relative; }
+  .halaman:last-child { page-break-after: auto; }
+  .halaman::after { content: "@sudutpandang · panduan bahan cerita"; position: absolute; bottom: 6mm; left: 16mm; font-size: 7.5pt; color: var(--pudar); letter-spacing: .05em; }
+
+  /* sampul */
+  .sampul { height: 100%; display: flex; flex-direction: column; justify-content: center; }
+  .sampul .akun { font-size: 13pt; letter-spacing: .12em; color: var(--pudar); text-transform: uppercase; }
+  .sampul h1 { font-size: 34pt; margin: 8px 0 14px; }
+  .sampul .sub { font-size: 13pt; max-width: 130mm; color: var(--pudar); }
+  .pita { display: flex; gap: 6px; margin: 26px 0; }
+  .pita span { flex: 1; height: 10px; border-radius: 5px; }
+  .daftar-seri { margin-top: 10px; border-top: 2px solid var(--tinta); }
+  .daftar-seri div { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px dashed var(--garis); }
+  .daftar-seri b { font-size: 11.5pt; }
+  .meta { margin-top: 26px; font-size: 9pt; color: var(--pudar); }
+
+  /* kepala seri */
+  .kepala { border-left: 8px solid var(--warna); padding: 4px 0 4px 14px; margin-bottom: 14px; }
+  .kepala .no { font-size: 9pt; letter-spacing: .14em; text-transform: uppercase; color: var(--warna); font-weight: 700; }
+  .kepala h2 { font-size: 22pt; }
+  .kepala p { margin: 4px 0 0; color: var(--pudar); }
+
+  h3 { font-size: 12.5pt; margin: 16px 0 6px; padding-bottom: 3px; border-bottom: 1.5px solid var(--tinta); }
+  p { margin: 6px 0; }
+  ul { margin: 4px 0 6px; padding-left: 18px; }
+  li { margin: 2px 0; }
+
+  .ringkas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 6px 0 4px; }
+  .ringkas div { background: rgba(255,255,255,.55); border: 1px solid var(--garis); border-radius: 6px; padding: 6px 8px; }
+  .ringkas small { display: block; font-size: 8pt; color: var(--pudar); text-transform: uppercase; letter-spacing: .06em; }
+  .ringkas b { font-size: 10pt; }
+
+  /* daftar cek */
+  .cek { list-style: none; padding-left: 0; }
+  .cek li { position: relative; padding-left: 22px; margin: 4px 0; page-break-inside: avoid; }
+  .cek li::before { content: ""; position: absolute; left: 0; top: 3px; width: 11px; height: 11px; border: 1.5px solid var(--tinta); border-radius: 2px; background: #fff; }
+  .cek li .ket { display: block; font-size: 9pt; color: var(--pudar); }
+
+  .kotak { border: 1.5px solid var(--warna, var(--tinta)); border-radius: 8px; padding: 9px 12px; margin: 10px 0; background: rgba(255,255,255,.5); page-break-inside: avoid; }
+  .kotak .judul { font-weight: 700; font-size: 9.5pt; letter-spacing: .06em; text-transform: uppercase; color: var(--warna, var(--tinta)); margin-bottom: 4px; }
+  .templat { font-family: Consolas, "Courier New", monospace; font-size: 9.3pt; white-space: pre-wrap; line-height: 1.55; margin: 0; }
+  .catatan { font-size: 9.3pt; color: var(--pudar); }
+
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 8px; font-size: 9.4pt; }
+  th { text-align: left; background: var(--tinta); color: var(--kertas); padding: 5px 7px; font-weight: 600; }
+  td { padding: 4px 7px; border-bottom: 1px solid var(--garis); vertical-align: top; }
+  tr { page-break-inside: avoid; }
+  td.c { width: 16px; }
+  td.c span { display: inline-block; width: 11px; height: 11px; border: 1.5px solid var(--tinta); border-radius: 2px; background: #fff; }
+  .tag { display: inline-block; font-size: 8pt; padding: 0 6px; border-radius: 8px; background: var(--warna); color: #fff; margin-left: 4px; vertical-align: 1px; }
+
+  .dua { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .hindari { break-before: avoid; }
+</style>
+</head>
+<body>
+
+<!-- ============ SAMPUL ============ -->
+<section class="halaman">
+  <div class="sampul">
+    <div class="akun">@sudutpandang</div>
+    <h1>Panduan Bahan Cerita</h1>
+    <div class="sub">Daftar hal yang perlu lu ceritain ke gua buat tiap seri. Dicek satu per satu, terus dikirim pelan-pelan. Nggak harus rapi, nggak harus sekaligus.</div>
+    <div class="pita">
+      <span style="background:var(--sulung)"></span><span style="background:var(--kata)"></span>
+      <span style="background:var(--sudut)"></span><span style="background:var(--renung)"></span>
+      <span style="background:var(--pov)"></span>
+    </div>
+    <div class="daftar-seri">
+      <div><span>Bagian 0</span><b>Cara pakai + Bahan dasar (sekali aja)</b></div>
+      <div><span>Seri 1</span><b>SULUNG &middot; cerita hidup</b></div>
+      <div><span>Seri 2</span><b>Kata Abang &middot; motivasi</b></div>
+      <div><span>Seri 3</span><b>Sudut Pandang &middot; cara pandang per topik</b></div>
+      <div><span>Seri 4</span><b>Renungan &middot; refleksi malam</b></div>
+      <div><span>Seri 5</span><b>POV &middot; situasi relatable</b></div>
+      <div><span>Penutup</span><b>Urutan ngirim + daftar cek</b></div>
+    </div>
+    <div class="meta">Versi 2 (SULUNG real-time) &middot; 27 November 2026 &middot; Isinya cuma pertanyaan dan struktur. Semua jawabannya harus dari pengalaman asli lu, nggak ada yang gua karang.</div>
+  </div>
+</section>
+
+<!-- ============ BAGIAN 0 ============ -->
+<section class="halaman" style="--warna: var(--tinta)">
+  <div class="kepala">
+    <div class="no">Bagian 0</div>
+    <h2>Cara pakai panduan ini</h2>
+    <p>Baca ini dulu sebelum mulai ngisi.</p>
+  </div>
+
+  <h3>Cara ngirim cerita ke gua</h3>
+  <ul>
+    <li><b>Tulis bebas aja.</b> Singkatan, typo, campur bahasa, loncat-loncat, semuanya nggak masalah. Nanti gua yang ngerapiin.</li>
+    <li><b>Ngirimnya boleh nyicil.</b> Satu seri, satu babak, atau bahkan satu pertanyaan per pesan juga oke.</li>
+    <li><b>Detail kecil itu emas.</b> Jam berapa, baunya kayak apa, kalimat persisnya, barang apa yang ada di situ. Detail kayak gini yang bikin penonton ngerasa "ini gua banget".</li>
+    <li><b>Kalimat asli orang ditulis apa adanya.</b> Kalau bapak/ibu lu ngomongnya pakai bahasa daerah, tulis versi aslinya, terus artinya.</li>
+    <li><b>Nama orang pakai nama samaran.</b> Terutama "dia" dan teman-teman lu. Adik-adik juga boleh disamarin.</li>
+    <li><b>Yang nggak mau diceritain, lewatin aja.</b> Tulis "skip". Gua nggak bakal ngisi pakai karangan.</li>
+    <li><b>Tandai yang rahasia.</b> Tulis <b>[JANGAN DIPOSTING]</b> buat hal yang cuma buat konteks gua, bukan buat masuk video.</li>
+  </ul>
+
+  <h3>Yang terjadi setelah lu kirim</h3>
+  <table>
+    <tr><th style="width:28px">#</th><th>Langkah</th><th>Siapa</th></tr>
+    <tr><td>1</td><td>Lu kirim cerita mentah (jawab pertanyaan di panduan ini)</td><td>Lu</td></tr>
+    <tr><td>2</td><td>Gua tanya balik kalau ada yang kurang jelas atau artinya bisa dua</td><td>Gua</td></tr>
+    <tr><td>3</td><td>Gua bikin naskah + storyboard (pakai skill penulisan), lu cek dan setujui</td><td>Gua &rarr; Lu</td></tr>
+    <tr><td>4</td><td>Gua bikin scene dan render video, lu nilai hasilnya</td><td>Gua &rarr; Lu</td></tr>
+    <tr><td>5</td><td>Rekam narasi, terus musik, efek suara, dan subtitle</td><td>Lu + Gua</td></tr>
+  </table>
+
+  <div class="kotak">
+    <div class="judul">Pegangan dari panduan emosi proyek</div>
+    <p style="margin:0">Spesifik ngalahin umum. Lucu dulu, baru dihantam. Kesadaran pribadi ("ternyata..."), bukan nasihat ("kalian harus..."). Jadi pas lu cerita, fokusnya ke <b>apa yang kejadian</b> dan <b>apa yang lu rasain waktu itu</b>, bukan ke pelajarannya. Pelajarannya biar keluar sendiri.</p>
+  </div>
+</section>
+
+<section class="halaman" style="--warna: var(--tinta)">
+  <div class="kepala">
+    <div class="no">Bagian 0</div>
+    <h2>Bahan dasar</h2>
+    <p>Diisi sekali aja, dipakai di kelima seri. Ini fondasi persona "abang".</p>
+  </div>
+
+  <h3>A. Tentang lu</h3>
+  <ul class="cek">
+    <li>Umur lu sekarang, dan umur waktu pertama kali merantau</li>
+    <li>Asal lu dari kota/daerah mana <span class="ket">Boleh disamarin kalau nggak mau terlalu kelihatan. Cukup "kota kecil di Jawa Tengah" misalnya.</span></li>
+    <li>Udah berapa lama di Jakarta</li>
+    <li>Kerjaan/kesibukan sekarang, sejauh yang lu mau tunjukin</li>
+    <li>Tiga kata yang menurut lu paling ngegambarin diri lu sekarang</li>
+    <li>Tiga kata yang ngegambarin "gua yang dulu" waktu baru berangkat</li>
+  </ul>
+
+  <h3>B. Keluarga</h3>
+  <ul class="cek">
+    <li>Bapak dan ibu: masih ada atau nggak, kerjaannya apa, sifatnya kayak gimana</li>
+    <li>Lu manggil mereka apa (Bapak/Ibu, Ayah/Mama, Abah/Umi, dll.)</li>
+    <li>Adik-adik lu manggil lu apa (Abang, Mas, Aa, Kak, dll.)</li>
+    <li>Tiap adik: umur, nama panggilan/samaran, satu ciri fisik, satu ciri sifat <span class="ket">Ini sekalian dipakai buat desain 4 karakter adik.</span></li>
+  </ul>
+
+  <h3>C. Suara dan batasan persona "abang"</h3>
+  <ul class="cek">
+    <li>Kata-kata khas yang sering lu pakai kalau ngobrol <span class="ket">Misalnya cara lu bilang "santai", "gapapa", atau umpatan halus yang lu biasa pakai.</span></li>
+    <li>Topik yang <b>nggak mau</b> lu bahas di akun sama sekali <span class="ket">Misalnya agama, politik, kerjaan kantor, atau nama tempat tertentu.</span></li>
+    <li>Siapa aja yang nggak boleh tau akun ini (kalau ada), biar detail yang bisa bikin lu dikenali kita hindari</li>
+  </ul>
+
+  <h3>D. Keputusan yang masih kebuka</h3>
+  <table>
+    <tr><th></th><th>Pertanyaan</th><th>Kenapa penting</th></tr>
+    <tr><td class="c"><span></span></td><td>Arti topi krem dan kacamata hitam buat lu. Mulai dipakai sejak kapan? Ada ceritanya, atau cuma gaya?</td><td>Kalau ada ceritanya, bisa jadi reveal di SULUNG Ep 28. Kalau nggak ada, cukup jadi simbol.</td></tr>
+    <tr><td class="c"><span></span></td><td>Benda dari rumah yang lu bawa ke Jakarta (dan masih ada sampai sekarang)</td><td>Kandidat benda simbol yang muncul berulang di seri.</td></tr>
+    <tr><td class="c"><span></span></td><td>Kalimat penutup tetap di tiap episode SULUNG. Usul gua: "...dan gua belum selesai cerita." Lu punya versi sendiri?</td><td>Ciri khas yang bikin orang nunggu part berikutnya.</td></tr>
+    <tr><td class="c"><span></span></td><td>Narasi: rekam suara lu sendiri, atau pakai suara AI (Edge TTS)?</td><td>Suara asli jauh lebih emosional, tapi butuh waktu rekam.</td></tr>
+    <tr><td class="c"><span></span></td><td>Nama @sudutpandang di TikTok, Instagram, YouTube masih kosong?</td><td>Kalau udah dipakai orang, pakai cadangan @sudutpandang.id.</td></tr>
+  </table>
+</section>
+
+<!-- ============ SERI 1 SULUNG ============ -->
+<section class="halaman" style="--warna: var(--sulung)">
+  <div class="kepala">
+    <div class="no">Seri 1</div>
+    <h2>SULUNG</h2>
+    <p>Cerita hidup lu, berurutan dari rumah sampai "gua yang sekarang". Ini tulang punggung akun.</p>
+  </div>
+  <div class="ringkas">
+    <div><small>Durasi</small><b>45&ndash;90 detik</b></div>
+    <div><small>Jumlah</small><b>23 ep + jalan terus</b></div>
+    <div><small>Ritme</small><b>3 ep / minggu</b></div>
+    <div><small>Kartu judul</small><b>SULUNG &middot; Part N</b></div>
+  </div>
+
+  <h3>Cara lu ceritain SULUNG</h3>
+  <p>SULUNG itu satu-satunya seri yang harus <b>urut</b>. Jadi bahannya dikirim per babak, mulai dari Babak 1. Lu nggak perlu mikirin episodenya, cukup ceritain kejadiannya. Nanti gua yang motong jadi episode.</p>
+  <p>Buat tiap kejadian penting, coba jawab 5 hal ini:</p>
+  <div class="kotak">
+    <div class="judul">5 pertanyaan per kejadian</div>
+    <ol style="margin:2px 0 0; padding-left:18px">
+      <li><b>Kapan dan di mana?</b> Umur berapa, jam berapa, tempatnya kayak apa.</li>
+      <li><b>Siapa aja yang ada?</b></li>
+      <li><b>Apa yang kejadian?</b> Urutannya, dan kalimat persis yang diomongin.</li>
+      <li><b>Apa yang lu rasain waktu itu?</b> Bukan yang lu rasain sekarang.</li>
+      <li><b>Apa yang lu sadarin setelahnya?</b> Boleh kosong kalau belum ada.</li>
+    </ol>
+  </div>
+
+  <h3>Urutan v3: real-time</h3>
+  <p class="catatan" style="margin-top:0">Rumah &rarr; Dia (sebelum merantau) &rarr; Berangkat &rarr; Jakarta (jalan terus, tanpa tanggal tamat). Tiga babak pertama itu kilas balik, Jakarta diceritain sambil jalan.</p>
+
+  <h3>Babak 1 &middot; RUMAH <span class="tag">Ep 1&ndash;7</span></h3>
+  <p class="catatan">Pertanyaan besar: gimana rasanya jadi abang buat empat orang sekaligus? Data Ayah, Mama, dan adik-adik udah ada dari bahan dasar. Yang dibutuhin kejadiannya.</p>
+  <ul class="cek">
+    <li>Gambaran rumah, satu hari biasa dengan 5 cowok, kejadian paling lucu <span class="ket">Ep 1&ndash;2.</span></li>
+    <li>Satu kejadian yang paling "dia banget" buat adik kedua, adik ketiga, Babang, dan Dedek <span class="ket">Ep 3.</span></li>
+    <li>Momen Ayah nunjukin sayang tanpa ngomong, bengkel las, kalimat Ayah <span class="ket">Ep 4.</span></li>
+    <li>Momen Mama yang paling lu inget, kalimat Mama <span class="ket">Ep 5.</span></li>
+    <li>Momen pertama harus dewasa duluan, hal yang nggak pernah lu bilang soal jadi sulung <span class="ket">Ep 6&ndash;7.</span></li>
+    <li>Kapan dan di mana pertama ketemu dia <span class="ket">Jembatan ke Babak 2.</span></li>
+  </ul>
+</section>
+
+<section class="halaman" style="--warna: var(--sulung)">
+  <h3 style="margin-top:0">Babak 2 &middot; DIA <span class="tag">Ep 8&ndash;16</span></h3>
+  <p class="catatan">Pertanyaan besar: ini orangnya, atau ini pelajarannya? Kejadiannya sebelum merantau. Nama samaran, tanpa wajah, tanpa detail yang bikin dia gampang dikenali, dan tanpa jelek-jelekin dia.</p>
+  <ul class="cek">
+    <li>Nama samaran buat dia, dan kapan kejadiannya (masa kuliah? berapa lama?)</li>
+    <li>Pertama kali lu lihat dia: di mana, dia lagi ngapain, kesan pertama lu</li>
+    <li>Gimana mulai ngobrol atau chat pertama. Ada kalimat chat yang masih lu inget?</li>
+    <li>Kebiasaan kecil kalian berdua, yang sekarang lu kangenin</li>
+    <li>Momen paling manis, atau hari kalian jadian</li>
+    <li>Satu detik pertama lu ngerasa ada yang janggal</li>
+    <li>Konflik pertama, dan hal yang nggak pernah diomongin</li>
+    <li>Kenapa hubungannya rumit. Ini inti dari "kompleks" <span class="ket">Boleh ditandai [JANGAN DIPOSTING] buat bagian yang cuma buat konteks gua.</span></li>
+    <li>Usaha lu buat bertahan</li>
+    <li>Gimana berakhirnya: siapa yang ngakhirin, chat atau kalimat terakhir</li>
+    <li>Hari-hari setelahnya: rutinitas tanpa dia, barang yang masih ada, lagu yang nggak bisa lu dengerin</li>
+  </ul>
+
+  <div class="dua">
+    <div>
+      <h3>Babak 3 &middot; BERANGKAT <span class="tag">Ep 17&ndash;23</span></h3>
+      <ul class="cek">
+        <li>Hal pertama yang bikin senyum lagi, apa yang bikin bangkit</li>
+        <li>Masa skripsian (kacamata mulai muncul)</li>
+        <li>Hari wisuda dan momen medali <span class="ket">Benda simbol muncul pertama kali.</span></li>
+        <li>Mimpi, kenapa Jakarta, keputusan merantau</li>
+        <li>Reaksi Ayah, Mama, dan adik-adik</li>
+        <li>Malam terakhir, medali masuk tas, hari berangkat</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Babak 4 &middot; JAKARTA <span class="tag">Ep 24&ndash;&infin;</span></h3>
+      <ul class="cek">
+        <li><b>Bagian A:</b> Agustus 2026 sampai sekarang. Hari pertama, kos, culture shock, telepon Mama, sepi, titik terendah, menang kecil, medali di kamar</li>
+        <li><b>Bagian B:</b> jurnal mingguan, 3&ndash;5 baris tiap minggu, diisi terus</li>
+        <li><b>Surat:</b> buat gua yang dulu, adik-adik, Ayah, Mama, dia. Kapan aja lu siap</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERI 2 KATA ABANG ============ -->
+<section class="halaman" style="--warna: var(--kata)">
+  <div class="kepala">
+    <div class="no">Seri 2</div>
+    <h2>Kata Abang</h2>
+    <p>Motivasi pendek, satu pesan per video. Rasanya kayak abang ngomong langsung ke adiknya, dan pesannya lahir dari kejadian yang lu alamin sendiri.</p>
+  </div>
+  <div class="ringkas">
+    <div><small>Durasi</small><b>15&ndash;30 detik</b></div>
+    <div><small>Isi</small><b>1 pesan</b></div>
+    <div><small>Visual</small><b>Gua yang sekarang</b></div>
+    <div><small>Kartu judul</small><b>Kata Abang #N</b></div>
+  </div>
+
+  <h3>Struktur satu video</h3>
+  <table>
+    <tr><th style="width:90px">Bagian</th><th>Isinya</th><th style="width:70px">Detik</th></tr>
+    <tr><td>Hook</td><td>Kalimat yang nyentil langsung, atau situasi yang penonton kenal</td><td>0&ndash;2</td></tr>
+    <tr><td>Pengalaman</td><td>Satu kejadian singkat dari hidup lu yang jadi asal pesan ini</td><td>2&ndash;15</td></tr>
+    <tr><td>Kesadaran</td><td>"Ternyata..." Hal yang lu sadarin dari kejadian itu</td><td>15&ndash;25</td></tr>
+    <tr><td>Kalimat abang</td><td>Satu kalimat pendek yang bisa di-screenshot</td><td>25&ndash;30</td></tr>
+  </table>
+
+  <h3>Yang perlu lu ceritain per video</h3>
+  <ul class="cek">
+    <li><b>Pesannya apa</b>, dalam satu kalimat kasar. Nanti gua yang haluskan.</li>
+    <li><b>Buat siapa</b> pesan ini: adik lu sendiri, sesama perantau, orang yang lagi patah hati, atau diri lu yang dulu</li>
+    <li><b>Kejadian asli di baliknya</b>: kapan lu belajar hal ini, apa yang kejadian</li>
+    <li><b>Apa yang dulu lu pikir</b> sebelum sadar</li>
+    <li><b>Kalimat versi lu sendiri</b>, cara lu ngomongnya kalau lagi nongkrong</li>
+  </ul>
+
+  <h3>Pancingan buat ngumpulin ide</h3>
+  <p>Jawab cepet aja, satu baris per pertanyaan. Tiap jawaban bisa jadi satu video.</p>
+  <ul class="cek">
+    <li>Hal yang pengin lu bilang ke adik lu, tapi belum pernah lu omongin</li>
+    <li>Nasihat yang dulu lu benci, tapi ternyata bener</li>
+    <li>Kesalahan yang nggak bakal lu ulang</li>
+    <li>Hal yang lu pengin ada orang yang bilang ke lu waktu baru nyampe Jakarta</li>
+    <li>Hal yang bikin lu tetep jalan pas lagi pengin nyerah</li>
+    <li>Kebiasaan kecil yang ngubah hidup lu</li>
+    <li>Hal soal duit yang lu pelajari dengan cara yang pahit</li>
+    <li>Hal soal cinta yang baru lu ngerti setelah semuanya selesai</li>
+  </ul>
+
+  <div class="kotak">
+    <div class="judul">Templat kirim ke gua</div>
+<pre class="templat">KATA ABANG
+Pesan      : ...
+Buat siapa : ...
+Kejadiannya: ...
+Dulu gua pikir: ...
+Cara gua ngomongnya: "..."</pre>
+  </div>
+</section>
+
+<!-- ============ SERI 3 SUDUT PANDANG ============ -->
+<section class="halaman" style="--warna: var(--sudut)">
+  <div class="kepala">
+    <div class="no">Seri 3</div>
+    <h2>Sudut Pandang</h2>
+    <p>Cara pandang abang soal satu topik. Isinya bukan "yang bener itu begini", tapi "dulu gua mikir begini, sekarang gua lihatnya begini".</p>
+  </div>
+  <div class="ringkas">
+    <div><small>Durasi</small><b>30&ndash;60 detik</b></div>
+    <div><small>Isi</small><b>1 topik</b></div>
+    <div><small>Visual</small><b>Topik digambar besar</b></div>
+    <div><small>Kartu judul</small><b>Sudut Pandang: [topik]</b></div>
+  </div>
+
+  <h3>Struktur satu video</h3>
+  <table>
+    <tr><th style="width:110px">Bagian</th><th>Isinya</th><th style="width:70px">Detik</th></tr>
+    <tr><td>Hook</td><td>Pandangan umum soal topik ini yang sering didenger orang</td><td>0&ndash;3</td></tr>
+    <tr><td>Dulu</td><td>Gimana lu dulu mandang topik ini</td><td>3&ndash;15</td></tr>
+    <tr><td>Titik balik</td><td>Kejadian asli yang bikin pandangan lu berubah</td><td>15&ndash;35</td></tr>
+    <tr><td>Sekarang</td><td>Cara lu lihat topik ini sekarang</td><td>35&ndash;50</td></tr>
+    <tr><td>Penutup</td><td>Satu kalimat, plus pertanyaan buat kolom komentar</td><td>50&ndash;60</td></tr>
+  </table>
+
+  <h3>Yang perlu lu ceritain per topik</h3>
+  <ul class="cek">
+    <li><b>Topiknya</b>, satu atau dua kata</li>
+    <li><b>Pandangan umum</b> yang sering lu denger soal topik ini</li>
+    <li><b>Pandangan lu dulu</b></li>
+    <li><b>Kejadian yang ngubah pandangan lu</b>, pakai 5 pertanyaan per kejadian dari halaman SULUNG</li>
+    <li><b>Pandangan lu sekarang</b></li>
+    <li><b>Hal yang menurut lu sering disalahpahami orang</b> soal topik ini</li>
+    <li><b>Pertanyaan buat penonton</b> yang pengin lu tanyain balik</li>
+  </ul>
+
+  <h3>Pilih topik yang lu punya ceritanya</h3>
+  <p>Centang topik yang beneran ada pengalamannya. Topik di luar daftar juga boleh lu tambahin.</p>
+  <div class="dua" style="grid-template-columns: repeat(4, 1fr); gap: 0 10px;">
+    <ul class="cek" style="margin:0"><li>Gagal</li><li>Kesepian</li><li>Mantan</li><li>Gengsi</li></ul>
+    <ul class="cek" style="margin:0"><li>Jadi anak pertama</li><li>Merantau</li><li>Pulang kampung</li><li>Pertemanan</li></ul>
+    <ul class="cek" style="margin:0"><li>Duit dan gaji</li><li>Orang tua</li><li>Sukses</li><li>Ikhlas</li></ul>
+    <ul class="cek" style="margin:0"><li>Dibandingin</li><li>Umur dan target hidup</li><li>..................</li><li>..................</li></ul>
+  </div>
+
+  <div class="kotak">
+    <div class="judul">Templat kirim ke gua</div>
+<pre class="templat">SUDUT PANDANG: [topik]
+Kata orang biasanya: ...
+Dulu gua mikir     : ...
+Yang ngubah        : (ceritain kejadiannya)
+Sekarang gua lihat : ...
+Yang sering salah dipahami: ...
+Pertanyaan buat penonton  : ...</pre>
+  </div>
+</section>
+
+<!-- ============ SERI 4 RENUNGAN ============ -->
+<section class="halaman" style="--warna: var(--renung)">
+  <div class="kepala">
+    <div class="no">Seri 4</div>
+    <h2>Renungan</h2>
+    <p>Refleksi pelan dan tenang, buat diposting malam. Nggak perlu ada kesimpulan, kadang cukup satu pertanyaan yang nemenin orang sebelum tidur.</p>
+  </div>
+  <div class="ringkas">
+    <div><small>Durasi</small><b>15&ndash;30 detik</b></div>
+    <div><small>Posting</small><b>Malam</b></div>
+    <div><small>Visual</small><b>Hujan, lampu kota</b></div>
+    <div><small>Warna</small><b>Gelap, biru tua</b></div>
+  </div>
+
+  <h3>Struktur satu video</h3>
+  <table>
+    <tr><th style="width:110px">Bagian</th><th>Isinya</th><th style="width:70px">Detik</th></tr>
+    <tr><td>Suasana</td><td>Gambar pelan: kamar kos, jendela, hujan, lampu kota. Belum ada kata-kata.</td><td>0&ndash;3</td></tr>
+    <tr><td>Pikiran</td><td>Hal yang lagi muter di kepala, diomongin pelan</td><td>3&ndash;20</td></tr>
+    <tr><td>Kalimat terakhir</td><td>Satu kalimat atau pertanyaan yang dibiarin menggantung</td><td>20&ndash;30</td></tr>
+  </table>
+
+  <h3>Yang perlu lu ceritain per video</h3>
+  <ul class="cek">
+    <li><b>Pikiran yang sering dateng</b> pas lu sendirian malam-malam</li>
+    <li><b>Lu lagi di mana</b> pas pikiran itu dateng (kos, motor, KRL, kasur, warung)</li>
+    <li><b>Suasananya:</b> hujan, sepi, suara kipas, notifikasi yang nggak ada</li>
+    <li><b>Perasaannya</b> dalam satu kata (kangen, capek, lega, takut, bersyukur)</li>
+    <li><b>Pertanyaan yang belum kejawab</b> sampai sekarang</li>
+  </ul>
+
+  <h3>Pancingan buat ngumpulin ide</h3>
+  <ul class="cek">
+    <li>Hal yang bikin lu susah tidur</li>
+    <li>Hal yang lu syukuri tapi jarang lu bilang</li>
+    <li>Orang yang tiba-tiba lu inget malam-malam, dan kenapa</li>
+    <li>Kebiasaan yang ngingetin lu sama rumah</li>
+    <li>Pertanyaan soal masa depan yang bikin lu takut</li>
+    <li>Hal yang dulu penting banget, sekarang nggak lagi</li>
+  </ul>
+
+  <div class="kotak">
+    <div class="judul">Templat kirim ke gua</div>
+<pre class="templat">RENUNGAN
+Pikirannya : ...
+Gua lagi di: ...
+Suasananya : ...
+Rasanya    : (satu kata)
+Pertanyaan yang belum kejawab: ...</pre>
+  </div>
+</section>
+
+<!-- ============ SERI 5 POV ============ -->
+<section class="halaman" style="--warna: var(--pov)">
+  <div class="kepala">
+    <div class="no">Seri 5</div>
+    <h2>POV</h2>
+    <p>Situasi relatable yang lucu atau nyesek, langsung dari sudut pandang orangnya. Seri ini paling gampang ditemuin penonton baru.</p>
+  </div>
+  <div class="ringkas">
+    <div><small>Durasi</small><b>15&ndash;30 detik</b></div>
+    <div><small>Nada</small><b>Lucu atau nyesek</b></div>
+    <div><small>Visual</small><b>Ramai, ekspresif</b></div>
+    <div><small>Kartu judul</small><b>POV: ...</b></div>
+  </div>
+
+  <h3>Struktur satu video</h3>
+  <table>
+    <tr><th style="width:110px">Bagian</th><th>Isinya</th><th style="width:70px">Detik</th></tr>
+    <tr><td>Judul POV</td><td>"POV: lu ..." Situasinya kebaca dalam satu kalimat</td><td>0&ndash;2</td></tr>
+    <tr><td>Kejadian</td><td>2&ndash;4 langkah kejadian yang makin lama makin naik</td><td>2&ndash;20</td></tr>
+    <tr><td>Dalam hati vs keluar</td><td>Yang lu pikirin versus yang akhirnya lu omongin</td><td>bagian dari kejadian</td></tr>
+    <tr><td>Pukulan</td><td>Punchline lucu, atau satu kalimat yang bikin diem</td><td>20&ndash;30</td></tr>
+  </table>
+
+  <h3>Yang perlu lu ceritain per video</h3>
+  <ul class="cek">
+    <li><b>Situasinya</b> dalam satu kalimat "POV: lu ..."</li>
+    <li><b>Siapa aja yang terlibat</b> (adik, ibu, teman kos, bos, dia)</li>
+    <li><b>Kejadiannya step by step</b>, dengan kalimat persis yang diomongin</li>
+    <li><b>Yang lu pikirin dalam hati</b> vs <b>yang lu omongin</b></li>
+    <li><b>Ujungnya:</b> lucu, nyesek, atau lucu-terus-nyesek</li>
+    <li><b>Ini kejadian asli lu</b> atau situasi umum yang sering lu lihat? <span class="ket">Dua-duanya boleh. Bedanya, yang asli bisa disambungin ke SULUNG.</span></li>
+  </ul>
+
+  <h3>Pancingan buat ngumpulin ide</h3>
+  <div class="dua">
+    <ul class="cek">
+      <li>Momen khas anak sulung</li>
+      <li>Momen khas punya 4 adik cowok</li>
+      <li>Momen khas anak kos dan perantau</li>
+      <li>Pertanyaan keluarga pas lu pulang kampung</li>
+    </ul>
+    <ul class="cek">
+      <li>Momen pas gajian vs akhir bulan</li>
+      <li>Momen chat yang dibaca tapi nggak dibales</li>
+      <li>Momen pura-pura baik-baik aja di telepon</li>
+      <li>Momen di KRL atau di jalanan Jakarta</li>
+    </ul>
+  </div>
+
+  <div class="kotak">
+    <div class="judul">Templat kirim ke gua</div>
+<pre class="templat">POV: lu ...
+Yang terlibat: ...
+Kejadian     : 1) ...  2) ...  3) ...
+Dalam hati   : "..."
+Yang keluar  : "..."
+Ujungnya     : lucu / nyesek / dua-duanya
+Asli atau umum: ...</pre>
+  </div>
+</section>
+
+<!-- ============ PENUTUP ============ -->
+<section class="halaman" style="--warna: var(--tinta)">
+  <div class="kepala">
+    <div class="no">Penutup</div>
+    <h2>Urutan ngirim</h2>
+    <p>Biar produksi bisa jalan secepatnya, ini urutan yang gua saranin.</p>
+  </div>
+
+  <table>
+    <tr><th></th><th style="width:28px">#</th><th>Kirim ini</th><th>Biar gua bisa</th></tr>
+    <tr><td class="c"><span></span></td><td>1</td><td>Bahan dasar: bagian A, B, C, dan D <b>(selesai)</b></td><td>Ngunci persona, desain 4 adik, dan benda simbol</td></tr>
+    <tr><td class="c"><span></span></td><td>2</td><td>SULUNG Babak 1 (Rumah)</td><td>Nulis naskah Ep 1 sampai Ep 7</td></tr>
+    <tr><td class="c"><span></span></td><td>3</td><td>3 ide Kata Abang + 3 ide POV</td><td>Ngisi jadwal di sela-sela SULUNG di minggu pertama</td></tr>
+    <tr><td class="c"><span></span></td><td>4</td><td>2 topik Sudut Pandang + 2 Renungan</td><td>Ngisi jadwal minggu kedua</td></tr>
+    <tr><td class="c"><span></span></td><td>5</td><td>SULUNG Babak 2 (Dia) dan Babak 3 (Berangkat)</td><td>Lanjut Ep 8 sampai Ep 23 sebelum Babak 1 abis tayang</td></tr>
+    <tr><td class="c"><span></span></td><td>6</td><td>SULUNG Babak 4 (Jakarta): bagian A, terus jurnal mingguan</td><td>Ngejar sampai "hari ini", terus jalan real-time</td></tr>
+  </table>
+
+  <h3>Kenapa urutannya begini</h3>
+  <ul>
+    <li>Babak 1 tayang sekitar 2&ndash;3 minggu. Jadi selama itu, bahan Babak 2 udah harus masuk.</li>
+    <li>Seri pendek (Kata Abang, POV) cepet dibikin dan jadi pintu masuk penonton baru, jadi idenya dibutuhin dari awal.</li>
+    <li>Babak 2 (Dia) paling berat buat diceritain. Mulai nyicil dari sekarang, biar nggak keburu-buru.</li>
+    <li>Babak 1&ndash;3 abis tayang sekitar 8 minggu. Pas Babak Jakarta mulai, lu udah ±6 bulan di sana.</li>
+  </ul>
+
+  <h3>Rangkuman: satu baris per seri</h3>
+  <table>
+    <tr><th>Seri</th><th>Inti yang gua butuhin dari lu</th></tr>
+    <tr><td><b style="color:var(--sulung)">SULUNG</b></td><td>Kejadian asli, urut per babak, pakai 5 pertanyaan per kejadian</td></tr>
+    <tr><td><b style="color:var(--kata)">Kata Abang</b></td><td>Satu pesan + kejadian asli yang ngelahirin pesan itu</td></tr>
+    <tr><td><b style="color:var(--sudut)">Sudut Pandang</b></td><td>Satu topik: dulu mikir apa, apa yang ngubah, sekarang gimana</td></tr>
+    <tr><td><b style="color:var(--renung)">Renungan</b></td><td>Pikiran malam + suasana + pertanyaan yang belum kejawab</td></tr>
+    <tr><td><b style="color:var(--pov)">POV</b></td><td>Situasi, kejadian step by step, dalam hati vs yang keluar, dan pukulannya</td></tr>
+  </table>
+
+  <div class="kotak">
+    <div class="judul">Satu aturan yang nggak bisa ditawar</div>
+    <p style="margin:0">Semua yang masuk video harus dari pengalaman asli lu. Kalau ada pertanyaan yang nggak bisa atau nggak mau lu jawab, tulis "skip". Bagian itu dibuang, bukan gua isi pakai karangan.</p>
+  </div>
+</section>
+
+</body>
+</html>

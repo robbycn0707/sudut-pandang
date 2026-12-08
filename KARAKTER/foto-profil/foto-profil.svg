@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <!-- Foto profil @sudutpandang: "gua yang sekarang" (topi krem + kacamata bening), senyum tipis.
+       Diambil dari bust('senyum') di lembar-karakter.html dengan CAP=true, GLASS='bening'. -->
+  <defs>
+    <filter id="b0" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+    <filter id="tex" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="1" seed="3" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 .12  0 0 0 0 .08  0 0 0 0 .05  .45 .45 .45 0 -.68" result="g"/>
+      <feComposite in="g" in2="SourceGraphic" operator="in" result="gc"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="gc"/></feMerge>
+    </filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/>
+      <feColorMatrix values="0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .14 0"/>
+    </filter>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#9a6650" stroke-width="1.1" opacity=".28"/>
+    </pattern>
+    <radialGradient id="gSkin" cx="40%" cy="32%" r="78%"><stop offset="0" stop-color="#FDEDE0"/><stop offset=".55" stop-color="#F6DAC6"/><stop offset="1" stop-color="#E7BFA4"/></radialGradient>
+    <linearGradient id="gFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2420" stop-opacity=".9"/><stop offset="1" stop-color="#5c524a" stop-opacity=".3"/></linearGradient>
+    <linearGradient id="gTeeB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#433e3a"/><stop offset=".5" stop-color="#262321"/><stop offset="1" stop-color="#171514"/></linearGradient>
+    <linearGradient id="gCap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4D3B6"/><stop offset="1" stop-color="#BFA783"/></linearGradient>
+    <linearGradient id="gBill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDB693"/><stop offset="1" stop-color="#A68F6C"/></linearGradient>
+    <linearGradient id="gSilver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F5F7"/><stop offset=".5" stop-color="#B8BCC2"/><stop offset="1" stop-color="#E2E4E7"/></linearGradient>
+    <!-- latar: kertas krem dengan cahaya sore keemasan di belakang kepala -->
+    <radialGradient id="bg" cx="50%" cy="44%" r="62%"><stop offset="0" stop-color="#FFF6E6"/><stop offset=".6" stop-color="#F4ECDD"/><stop offset="1" stop-color="#E9DCC6"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F7D79A" stop-opacity=".85"/><stop offset=".7" stop-color="#F3CF8E" stop-opacity=".35"/><stop offset="1" stop-color="#F3CF8E" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <circle cx="540" cy="510" r="400" fill="url(#glow)"/>
+  <!-- lingkaran coretan tipis -->
+  <g filter="url(#b0)" fill="none" stroke="#2B2622" stroke-linecap="round" opacity=".18" transform="translate(0 40)">
+    <path d="M540 120 C760 118 905 280 902 480 C899 690 735 840 540 842 C330 844 176 690 178 480 C180 280 330 122 540 120" stroke-width="5"/>
+  </g>
+  <!-- kilau kecil -->
+  <g filter="url(#b0)" stroke="#2B2622" stroke-width="3" stroke-linejoin="round">
+    <path d="M830 250 l9 22 l22 9 l-22 9 l-9 22 l-9 -22 l-22 -9 l22 -9 Z" fill="#FFF8EC"/>
+    <path d="M238 330 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 Z" fill="#FFF8EC"/>
+  </g>
+
+  <g transform="translate(100 92) scale(4.4)">
+  <g filter="url(#b0)"><g filter="url(#tex)">
+  <path d="M24 260 L30 220 C34 188 62 172 100 172 C138 172 166 188 170 220 L176 260 Z" fill="url(#gTeeB)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M46 196 Q58 184 74 180" fill="none" stroke="#5a544f" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+  <path d="M56 208 Q64 200 70 214 M132 214 Q138 204 146 210" fill="none" stroke="#45403c" stroke-width="2" stroke-linecap="round"/>
+  <rect x="86" y="150" width="28" height="28" fill="url(#gSkin)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M87 153 Q100 168 113 153 L113 167 Q100 173 87 167Z" fill="#C9937A" opacity=".4"/>
+  <path d="M82 175 Q100 188 118 175" fill="#1a1817" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M85 179.5 Q100 190 115 179.5" fill="none" stroke="#4a4541" stroke-width="1.8"/>
+  <path d="M84 176 Q100 200 116 176" fill="none" stroke="#8d939a" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M84 176 Q100 200 116 176" fill="none" stroke="url(#gSilver)" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.2 1.4"/>
+  <path d="M100 188 L100 191" stroke="#b8bcc2" stroke-width="1.6"/>
+  <rect x="96.8" y="190.5" width="6.4" height="10" rx="1.6" fill="url(#gSilver)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+  <path d="M98.6 192.5 L98.6 198" stroke="#fff" stroke-width="1" opacity=".9"/>
+  <circle cx="91" cy="184" r="1" fill="#fff"/>
+  <ellipse cx="56.5" cy="101" rx="7.5" ry="11.5" fill="url(#gSkin)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <ellipse cx="143.5" cy="101" rx="7.5" ry="11.5" fill="url(#gSkin)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M55.5 95 Q59.5 100 56.5 107 M144.5 95 Q140.5 100 143.5 107" fill="none" stroke="#C9937A" stroke-width="1.8" stroke-linecap="round" opacity=".7"/>
+  <path d="M100 40 C130 40 145 62 145 94 C145 115 141 129 132 141 L116 154 Q100 159 84 154 L68 141 C59 129 55 115 55 94 C55 62 70 40 100 40 Z" fill="url(#gSkin)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"/>
+  <path d="M134 64 C146 84 147 114 132 141 L118 152 C130 136 138 116 136 96 C135 84 132 72 128 66 Z" fill="#C9937A" opacity="0.3"/>
+  <path d="M134 64 C146 84 147 114 132 141 L118 152 C130 136 138 116 136 96 C135 84 132 72 128 66 Z" fill="url(#hatch)"/>
+  <path d="M64 112 Q70 124 76 134 M136 112 Q130 124 124 134" fill="none" stroke="#C9937A" stroke-width="3" stroke-linecap="round" opacity=".28"/>
+  <path d="M84 151 Q100 157 116 151 Q100 155 84 151Z" fill="#C9937A" opacity=".35"/>
+  <path d="M95 149.5 Q100 151.5 105 149.5" fill="none" stroke="#C9937A" stroke-width="1.6" stroke-linecap="round" opacity=".6"/>
+  <ellipse cx="70" cy="113" rx="6" ry="3" fill="#fff" opacity=".28"/>
+  <path d="M99 100 L98.5 108" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+  <path d="M55.5 98 C53 86 54 76 57 68 L63 69 C60 78 59 88 59 98 Z" fill="url(#gFade)"/>
+  <path d="M144.5 98 C147 86 146 76 143 68 L137 69 C140 78 141 88 141 98 Z" fill="url(#gFade)"/>
+  <path d="M57 78 l1 0 M57.4 84 l1 0 M57.8 90 l.8 0 M143 78 l-1 0 M142.6 84 l-1 0 M142.2 90 l-.8 0" stroke="#1A1715" stroke-width="1.6" stroke-linecap="round" opacity=".6"/>
+  <path d="M58 68 Q100 63 142 68 L142 84 Q100 76 58 84 Z" fill="#C9937A" opacity=".34"/>
+  <path d="M55 66 C55 37 76 21 100 21 C124 21 145 37 145 66 Z" fill="url(#gCap)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"/>
+  <path d="M121 25 Q145 37 145 64 L132 64 Q133 42 118 27 Z" fill="#000" opacity=".09"/>
+  <path d="M100 21 L100 58 M82 26 Q75 41 75 58 M118 26 Q125 41 125 58" fill="none" stroke="#A8916E" stroke-width="2"/>
+  <path d="M81 30 Q76 42 76.5 56 M119 30 Q124 42 123.5 56" fill="none" stroke="#EFE3CC" stroke-width=".9" stroke-dasharray="2 2"/>
+  <path d="M70 37 Q78 28 89 25" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" opacity=".45"/>
+  <circle cx="100" cy="21" r="3.6" fill="#B49C78" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path d="M57 61 Q100 49 143 61 Q139 72 100 73.5 Q61 72 57 61 Z" fill="url(#gBill)" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2"/>
+  <path d="M63 62 Q100 53 137 62" fill="none" stroke="#EFE3CC" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <path d="M66 64.5 Q84 59 100 58.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+  <path transform="translate(0 4)" d="M67 73 Q79 68 91 71 M109 71 Q121 68 133 73" fill="none" stroke="#1A1715" stroke-width="5" stroke-linecap="round"/>
+  <path d="M100 96 L97 110 Q97 114.5 102 114" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/>
+  <path d="M95 116 Q100 119 105 116" fill="none" stroke="#C9937A" stroke-width="1.8" stroke-linecap="round" opacity=".6"/>
+  <path d="M89 122 Q94.5 118 100 121 Q105.5 118 111 122" fill="none" stroke="#1A1715" stroke-width="3" stroke-linecap="round"/>
+  <path d="M64 81 L97 81 Q98 93 94 102 Q80 107 68.5 102 Q63 93 64 81 Z" fill="rgba(205,226,240,.2)"/>
+  <path d="M103 81 L136 81 Q137 93 131.5 102 Q120 107 106 102 Q102 93 103 81 Z" fill="rgba(205,226,240,.2)"/>
+  <ellipse cx="81" cy="92" rx="6.4" ry="4.3" fill="#FFFDF8" stroke="#2B2622" stroke-width="1.4"/>
+  <circle cx="81" cy="92.4" r="3.6" fill="#4a3022"/>
+  <circle cx="81" cy="92.4" r="1.8" fill="#120d0a"/>
+  <circle cx="82.26" cy="90.74" r="1.2" fill="#fff"/>
+  <path d="M74 90 Q81 85.5 88 89.5" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+  <ellipse cx="119" cy="92" rx="6.4" ry="4.3" fill="#FFFDF8" stroke="#2B2622" stroke-width="1.4"/>
+  <circle cx="119" cy="92.4" r="3.6" fill="#4a3022"/>
+  <circle cx="119" cy="92.4" r="1.8" fill="#120d0a"/>
+  <circle cx="120.26" cy="90.74" r="1.2" fill="#fff"/>
+  <path d="M112 90 Q119 85.5 126 89.5" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+  <path d="M70 99 L78 85 M110 99 L118 85" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+  <path d="M64 81 L97 81 Q98 93 94 102 Q80 107 68.5 102 Q63 93 64 81 Z M103 81 L136 81 Q137 93 131.5 102 Q120 107 106 102 Q102 93 103 81 Z" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M61 81.5 L139 81.5" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M97 85 Q100 83 103 85 M62 84 L55 90 M138 84 L145 90" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6"/>
+  <path d="M89 132 Q101 138 113 129" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M113.5 127 Q115.5 129 113 131.5" fill="none" stroke="#2B2622" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+  <path d="M95 143 Q100 145 105 143" fill="none" stroke="#C9937A" stroke-width="1.6" stroke-linecap="round" opacity=".5"/>
+  </g></g>
+  </g>
+
+  <!-- butiran kertas di atas semuanya -->
+  <rect width="1080" height="1080" filter="url(#paper)" style="mix-blend-mode:multiply"/>
+</svg>

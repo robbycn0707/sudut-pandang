@@ -1,0 +1,57 @@
+=====================================================================
+  BAHAN CERITA @sudutpandang  -  BACA INI DULU
+=====================================================================
+
+Folder ini isinya template yang tinggal lu isi. Gua bakal baca
+langsung dari file-file ini, jadi lu nggak perlu copas ke chat.
+
+---------------------------------------------------------------------
+CARA NGISI
+---------------------------------------------------------------------
+1. Buka file-nya (klik dua kali, kebuka di Notepad).
+2. Tulis jawaban lu di bawah tiap baris "Jawab:".
+   Boleh panjang, boleh beberapa baris, boleh pakai singkatan.
+3. Pertanyaan yang nggak mau lu jawab, tulis: skip
+4. Hal yang cuma buat konteks gua, JANGAN masuk video, kasih tanda:
+   [JANGAN DIPOSTING] ... tulisan lu ...
+5. Nama orang pakai nama samaran.
+6. Simpan (Ctrl+S).
+7. Ganti baris STATUS di paling atas file:
+     STATUS: belum     -> belum disentuh
+     STATUS: sebagian  -> udah diisi sebagian
+     STATUS: selesai   -> siap gua baca dan kerjain
+8. Bilang ke gua di chat, misalnya:
+     "gua udh isi 01 sama 02"
+   Nanti gua baca sendiri dari file-nya.
+
+Jangan hapus judul pertanyaan atau baris "Jawab:", biar gua gampang
+nemuin jawaban lu. Nambah catatan di mana aja juga boleh.
+
+---------------------------------------------------------------------
+DAFTAR FILE (urutan ngisi yang gua saranin)
+---------------------------------------------------------------------
+  01-BAHAN-DASAR.txt              <- SELESAI
+  02-SULUNG-BABAK-1-RUMAH.txt     <- isi ini sekarang
+  06-KATA-ABANG.txt               <- minimal 3 ide
+  09-POV.txt                      <- minimal 3 ide
+  07-SUDUT-PANDANG.txt            <- minimal 2 topik
+  08-RENUNGAN.txt                 <- minimal 2 ide
+  03-SULUNG-BABAK-2-DIA.txt       <- paling berat, nyicil aja
+  04-SULUNG-BABAK-3-BERANGKAT.txt
+  05-SULUNG-BABAK-4-JAKARTA.txt   <- bagian A dulu, bagian B (jurnal
+                                     mingguan) diisi terus
+
+Urutan SULUNG (kerangka v3, real-time):
+  Rumah -> Dia (sebelum merantau) -> Berangkat -> Jakarta (jalan terus)
+
+---------------------------------------------------------------------
+YANG GUA LAKUIN SETELAH LU BILANG "UDAH"
+---------------------------------------------------------------------
+1. Baca file yang lu sebut.
+2. Tanya balik kalau ada yang kurang jelas.
+3. Bikin naskah + storyboard (pakai skill penulisan yang sesuai),
+   disimpan di folder NASKAH/, terus lu cek dan setujui.
+4. Lanjut ke scene dan video.
+
+SATU ATURAN: semua yang masuk video harus dari pengalaman asli lu.
+Yang kosong atau "skip" dibuang, nggak bakal gua isi pakai karangan.

@@ -1,0 +1,87 @@
+STATUS: belum
+=====================================================================
+  06  KATA ABANG  (motivasi, 15-30 detik, 1 pesan per video)
+=====================================================================
+Rasanya kayak abang ngomong langsung ke adiknya. Pesannya harus lahir
+dari kejadian yang lu alamin sendiri, bukan kutipan internet.
+
+Struktur video: Hook (0-2) -> Pengalaman (2-15) -> "Ternyata..." (15-25)
+-> Kalimat abang yang bisa di-screenshot (25-30)
+
+Isi satu blok IDE per video. Kurang blok? Copas aja blok kosong di
+bawah. Minimal isi 3 dulu.
+
+---------------------------------------------------------------------
+PANCINGAN (jawab cepet satu baris, nanti bisa jadi ide)
+---------------------------------------------------------------------
+P1. Hal yang pengin lu bilang ke adik lu, tapi belum pernah lu omongin:
+
+P2. Nasihat yang dulu lu benci, tapi ternyata bener:
+
+P3. Kesalahan yang nggak bakal lu ulang:
+
+P4. Hal yang lu pengin ada orang bilang ke lu waktu baru nyampe Jakarta:
+
+P5. Hal yang bikin lu tetep jalan pas lagi pengin nyerah:
+
+P6. Kebiasaan kecil yang ngubah hidup lu:
+
+P7. Hal soal duit yang lu pelajari dengan cara pahit:
+
+P8. Hal soal cinta yang baru lu ngerti setelah semuanya selesai:
+
+
+---------------------------------------------------------------------
+IDE 1
+---------------------------------------------------------------------
+Pesan (1 kalimat kasar)        :
+Buat siapa                     :
+Kejadian asli di baliknya      :
+
+Dulu gua pikir                 :
+Cara gua ngomongnya (versi lu) : "..."
+
+
+---------------------------------------------------------------------
+IDE 2
+---------------------------------------------------------------------
+Pesan (1 kalimat kasar)        :
+Buat siapa                     :
+Kejadian asli di baliknya      :
+
+Dulu gua pikir                 :
+Cara gua ngomongnya (versi lu) : "..."
+
+
+---------------------------------------------------------------------
+IDE 3
+---------------------------------------------------------------------
+Pesan (1 kalimat kasar)        :
+Buat siapa                     :
+Kejadian asli di baliknya      :
+
+Dulu gua pikir                 :
+Cara gua ngomongnya (versi lu) : "..."
+
+
+---------------------------------------------------------------------
+IDE 4
+---------------------------------------------------------------------
+Pesan (1 kalimat kasar)        :
+Buat siapa                     :
+Kejadian asli di baliknya      :
+
+Dulu gua pikir                 :
+Cara gua ngomongnya (versi lu) : "..."
+
+
+---------------------------------------------------------------------
+IDE 5
+---------------------------------------------------------------------
+Pesan (1 kalimat kasar)        :
+Buat siapa                     :
+Kejadian asli di baliknya      :
+
+Dulu gua pikir                 :
+Cara gua ngomongnya (versi lu) : "..."
+

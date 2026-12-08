@@ -1,0 +1,84 @@
+# ==== Template .gitignore untuk auto-push (salin ke root project) ====
+
+# Rahasia / kredensial
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.json
+*.secret
+.claude/settings.local.json
+
+# Dependensi
+node_modules/
+bower_components/
+venv/
+.venv/
+env/
+virtualenv/
+__pypackages__/
+
+# Cache
+__pycache__/
+*.pyc
+.cache/
+.parcel-cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.next/
+.nuxt/
+.turbo/
+*.tmp
+*.log
+
+# Folder render / output / build
+out/
+output/
+outputs/
+render/
+renders/
+dist/
+build/
+exports/
+
+# Video & audio
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.ogg
+
+# Sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==== Khusus project Sudut Pandang ====
+# Foto asli user: cuma referensi lokal, JANGAN PERNAH diunggah ke mana pun (keputusan proyek 27 Nov 2026)
+KARAKTER/*.jpeg
+KARAKTER/*.jpg
+# Library musik & sound (hak cipta Artlist/Pixabay/meme, ±1,9 GB)
+SOUND/
+# Video referensi channel lain (cuma acuan gaya)
+REFERENSI/
+# Narasi mentah (audio)
+BAHAN AUDIO/
+# Proyek Remotion: dependensi & hasil render
+VIDEO/node_modules/
+VIDEO/out/
+# repo git kosong bawaan template Remotion (diganti nama, bukan dihapus)
+VIDEO/.git-bawaan-remotion/
