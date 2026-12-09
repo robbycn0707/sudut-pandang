@@ -16,12 +16,14 @@ Akun faceless **@sudutpandang** (TikTok, Reels, Shorts): seri animasi emosional 
 ## Yang udah jadi
 - Karakter, foto profil, banner & watermark YouTube (`KARAKTER/`).
 - Naskah SULUNG Ep 1–16 + script ElevenLabs (Part 9–16 versi v2 ±90 dtk gaya curhat, 9 Des 2026) (`NASKAH/`, `NASKAH/ELEVENLABS/`). Babak 2 punya ringkasan `NASKAH/SULUNG-BABAK2-00-RINGKASAN.md`.
-- Video Ep 1–9 (komposisi `SULUNG-EpXX-Musik` / `-TanpaMusik` di `VIDEO/src/Root.tsx`, adegan di `VIDEO/src/scenes/`). Hasil render di `VIDEO/out/` (nggak ikut ke GitHub).
+- Video Ep 1–10 (Part 10 = versi ±95 dtk pertama, 9 Des 2026; komposisi `SULUNG-EpXX-Musik` / `-TanpaMusik` di `VIDEO/src/Root.tsx`, adegan di `VIDEO/src/scenes/`). Hasil render di `VIDEO/out/` (nggak ikut ke GitHub).
 
 ## Masalah + solusi
 - Render 3D gagal/blank → pakai `--gl=angle`.
 - Efek suara kegedean (komplain user) → standar −40 dB, ±15 dB di bawah narasi.
 - Senyap total kelamaan nggak disukai → jeda maksimal ±1,3 dtk, pakai jeda alami audio.
+- Efek suara sintesis dianggap "suara AI generik" (Part 10) → pakai rekaman asli dari `SOUND/`.
+- Transkrip narasi: faster-whisper lokal (`large-v3-turbo`, CPU; GPU gagal karena cublas64_12.dll nggak ada).
 - Narasi bagian pelan kekecilan (Ep 7) → naikin per bagian pakai filter `volume` ffmpeg sebelum dipakai.
 - Connector ElevenLabs nggak bisa download file → download lewat Chrome user (Claude in Chrome).
 - Framing karakter kepotong → selalu cek frame (`scripts/cek-frame.mjs`) + contact sheet sebelum render full.

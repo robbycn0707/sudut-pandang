@@ -28,11 +28,14 @@ export type Orang2DProps = {
   opacity?: number;
   senyumLebar?: boolean; // senyum lebar kelihatan gigi + gingsul
   hp?: boolean; // pegang HP di tangan kanan (layar nyala)
+  topi?: string; // warna topi baseball (gua yang sekarang)
+  earphone?: boolean; // earphone kabel putih
+  mulut?: number; // 0..1 mulut kebuka (nyanyi/ngomong), nimpa senyum
 };
 
 export const Orang2D: React.FC<Orang2DProps> = ({
   x, y, skala = 1, kulit = "#F8DCC8", rambut = "#211b17", gayaRambut = "belahSamping", baju = "#F4F1EA", celana = "#3E5C80",
-  kacamata, malu = 0, senyum = true, mataTutup, lirik = 0, nengok = 0, tanganKanan = 0, siluet, napas = 0, opacity = 1, rok, senyumLebar, hp,
+  kacamata, malu = 0, senyum = true, mataTutup, lirik = 0, nengok = 0, tanganKanan = 0, siluet, napas = 0, opacity = 1, rok, senyumLebar, hp, topi, earphone, mulut = 0,
 }) => {
   const s = (c: string) => siluet ?? c;
   const garis = siluet ? siluet : TINTA;
@@ -98,7 +101,9 @@ export const Orang2D: React.FC<Orang2DProps> = ({
                 <path key={`a${k}`} d={`M${k * 22 - 10} -494 L${k * 22 + 10} -495`} stroke={TINTA} strokeWidth={4} strokeLinecap="round" />
               ))}
               {/* mulut */}
-              {senyumLebar ? (
+              {mulut > 0.05 ? (
+                <ellipse cx={0} cy={-445} rx={9 + mulut * 4} ry={3 + mulut * 10} fill="#7a2f2a" stroke={TINTA} strokeWidth={3.5} />
+              ) : senyumLebar ? (
                 <g>
                   <path d="M-18 -450 Q0 -428 18 -450 Z" fill="#7a2f2a" stroke={TINTA} strokeWidth={3.5} strokeLinejoin="round" />
                   <path d="M-15 -449 L15 -449 L13 -444 L-13 -444 Z" fill="#FFFFFF" />
@@ -117,7 +122,22 @@ export const Orang2D: React.FC<Orang2DProps> = ({
               )}
             </>
           )}
+          {topi && (
+            <g stroke={garis} strokeWidth={sw} strokeLinejoin="round">
+              <path d="M-66 -494 Q-68 -572 0 -572 Q68 -572 66 -494 Q0 -508 -66 -494 Z" fill={s(topi)} />
+              {!siluet && <path d="M0 -572 L0 -500" stroke="rgba(0,0,0,.18)" strokeWidth={3} fill="none" />}
+              <path d="M-74 -496 Q0 -514 74 -496 Q60 -478 0 -482 Q-60 -478 -74 -496 Z" fill={s(topi)} />
+            </g>
+          )}
+          {earphone && !siluet && (
+            <g>
+              {[-1, 1].map((k) => <ellipse key={k} cx={k * 60} cy={-470} rx={8} ry={10} fill="#FFFFFF" stroke={TINTA} strokeWidth={2.5} />)}
+            </g>
+          )}
         </g>
+        {earphone && !siluet && (
+          <path d={`M-60 -460 Q-50 -400 -8 -380 M60 -460 Q50 -400 8 -380 M0 -382 Q${10 + tanganKanan * 40} -300 ${67 + tanganKanan * 90} ${-218 - tanganKanan * 90}`} fill="none" stroke="#F4F4F4" strokeWidth={3} />
+        )}
       </g>
     </g>
   );
