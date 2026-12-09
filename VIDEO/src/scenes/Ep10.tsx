@@ -504,10 +504,10 @@ export const Ep10: React.FC<{ musik: boolean }> = ({ musik }) => {
             }} />
           </Sequence>
           {/* refleksi: Freedom, naik pelan sampai puncak, mati pas senyap */}
-          <Sequence from={f(V(57.9))} durationInFrames={f(V(J2) + 0.25 - V(57.9))} layout="none">
+          <Sequence from={f(V(57.9))} durationInFrames={f(J2 + 0.5 + 0.3 - V(57.9))} layout="none">
             <Audio src={staticFile("ep10/sfx/musik-haru.m4a")} volume={(fr) => {
               const t = V(57.9) + fr / FPS;
-              return gain("musik-haru.m4a", -34) * interpolate(t, [V(57.9), V(58.6), V(J2) - 0.1, V(J2) + 0.25], [0, 1, 1, 0], clamp);
+              return gain("musik-haru.m4a", -34) * interpolate(t, [V(57.9), V(58.6), J2 + 0.5 - 0.1, J2 + 0.5 + 0.3], [0, 1, 1, 0], clamp);
             }} />
           </Sequence>
           {/* penutup: sound romantis lagi (loop ke awal) */}
