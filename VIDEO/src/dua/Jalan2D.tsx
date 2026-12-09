@@ -19,7 +19,7 @@ export const campur = (a: string, b: string, p: number) => {
 type Pengendara = Omit<Orang2DProps, "x" | "y">;
 
 /** satu pengendara duduk: badan atas pakai Orang2D (dipotong di pinggul), paha & betis digambar sendiri */
-const Duduk: React.FC<{ x: number; jok: number; o: Pengendara; id: string; lutut?: number }> = ({ x, jok, o, id, lutut = 110 }) => {
+const Duduk: React.FC<{ x: number; jok: number; o: Pengendara; id: string; lutut?: number; duaTangan?: boolean }> = ({ x, jok, o, id, lutut = 110, duaTangan }) => {
   const celana = o.siluet ?? o.celana ?? "#3E5C80";
   const garis = o.siluet ?? TINTA;
   return (
@@ -34,8 +34,16 @@ const Duduk: React.FC<{ x: number; jok: number; o: Pengendara; id: string; lutut
       <rect x={x + lutut - 22} y={jok - 30} width={36} height={150} rx={15} fill={celana} stroke={garis} strokeWidth={4} />
       <path d={`M${x + lutut - 26} ${jok + 118} q0 -14 22 -14 q30 0 30 18 l0 6 l-52 0 z`} fill={o.siluet ?? "#F7F5F0"} stroke={garis} strokeWidth={4} />
       <g clipPath={`url(#${id})`}>
-        <Orang2D x={x} y={jok + 235} {...o} />
+        <Orang2D x={x} y={jok + 235} {...o} tanpaTanganKiri={duaTangan} />
       </g>
+      {duaTangan && (
+        // tangan kiri nyilang di depan badan, megang setang
+        <g strokeLinecap="round" fill="none">
+          <path d={`M${x - 52} ${jok - 148} Q${x + 40} ${jok - 62} ${x + 196} ${jok - 98}`} stroke={garis} strokeWidth={38} />
+          <path d={`M${x - 52} ${jok - 148} Q${x + 40} ${jok - 62} ${x + 196} ${jok - 98}`} stroke={o.siluet ?? o.baju ?? "#F4F1EA"} strokeWidth={30} />
+          <circle cx={x + 200} cy={jok - 98} r={15} fill={o.siluet ?? o.kulit ?? "#F8DCC8"} stroke={garis} strokeWidth={4} />
+        </g>
+      )}
     </g>
   );
 };
@@ -96,7 +104,7 @@ export const Motor2D: React.FC<{
       <path d="M252 -362 L240 -428" stroke="#5D6168" strokeWidth={5} />
       <ellipse cx={236} cy={-440} rx={22} ry={16} fill="#BFD3E6" stroke={TINTA} strokeWidth={4} />
       <ellipse cx={262} cy={-318} rx={16} ry={20} fill={lampu > 0 ? "#FFF6C8" : "#F2F0E6"} stroke={TINTA} strokeWidth={4} />
-      <Duduk x={0} jok={jok} o={{ ...gua, tanganKanan: gua.tanganKanan ?? 1 }} id={`${id}-gua`} />
+      <Duduk x={0} jok={jok} o={{ ...gua, tanganKanan: gua.tanganKanan ?? 1 }} id={`${id}-gua`} duaTangan />
     </g>
   );
 };

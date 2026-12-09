@@ -31,11 +31,12 @@ export type Orang2DProps = {
   topi?: string; // warna topi baseball (gua yang sekarang)
   earphone?: boolean; // earphone kabel putih
   mulut?: number; // 0..1 mulut kebuka (nyanyi/ngomong), nimpa senyum
+  tanpaTanganKiri?: boolean; // tangan kiri nggak digambar (diganti tangan yang digambar sendiri, misal pegang setang)
 };
 
 export const Orang2D: React.FC<Orang2DProps> = ({
   x, y, skala = 1, kulit = "#F8DCC8", rambut = "#211b17", gayaRambut = "belahSamping", baju = "#F4F1EA", celana = "#3E5C80",
-  kacamata, malu = 0, senyum = true, mataTutup, lirik = 0, nengok = 0, tanganKanan = 0, siluet, napas = 0, opacity = 1, rok, senyumLebar, hp, topi, earphone, mulut = 0,
+  kacamata, malu = 0, senyum = true, mataTutup, lirik = 0, nengok = 0, tanganKanan = 0, siluet, napas = 0, opacity = 1, rok, senyumLebar, hp, topi, earphone, mulut = 0, tanpaTanganKiri,
 }) => {
   const s = (c: string) => siluet ?? c;
   const garis = siluet ? siluet : TINTA;
@@ -57,8 +58,12 @@ export const Orang2D: React.FC<Orang2DProps> = ({
       <g transform={`translate(0 ${-naik})`}>
         {gayaRambut === "panjang" && <path d="M-68 -500 Q-86 -380 -66 -300 Q0 -286 66 -300 Q86 -380 68 -500 Z" fill={s(rambut)} stroke={garis} strokeWidth={sw} />}
         {/* tangan kiri */}
-        <rect x={-82} y={-392} width={30} height={170} rx={14} fill={s(baju)} stroke={garis} strokeWidth={sw} transform="rotate(6 -67 -392)" />
-        <circle cx={-80} cy={-215} r={15} fill={s(kulit)} stroke={garis} strokeWidth={sw} />
+        {!tanpaTanganKiri && (
+          <>
+            <rect x={-82} y={-392} width={30} height={170} rx={14} fill={s(baju)} stroke={garis} strokeWidth={sw} transform="rotate(6 -67 -392)" />
+            <circle cx={-80} cy={-215} r={15} fill={s(kulit)} stroke={garis} strokeWidth={sw} />
+          </>
+        )}
         {/* badan */}
         <path d="M-60 -400 Q-66 -300 -58 -215 L58 -215 Q66 -300 60 -400 Q0 -414 -60 -400 Z" fill={s(baju)} stroke={garis} strokeWidth={sw} strokeLinejoin="round" />
         {!siluet && <path d="M-20 -404 Q0 -386 20 -404" fill="none" stroke={garis} strokeWidth={3} />}
