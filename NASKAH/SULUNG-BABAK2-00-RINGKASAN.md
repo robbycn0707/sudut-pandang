@@ -1,6 +1,6 @@
 # SULUNG · Babak 2: DIA (Part 8–16) — Ringkasan
 
-**Draf v1 · 7 Desember 2026.** Sumber: narasi buatan lu (`BAHAN-CERITA/SULUNG-BABAK2-DIA-narasi-v2-emosional.md`) + jawaban D1–D23 (`BAHAN-CERITA/03-SULUNG-BABAK-2-DIA.txt`). File "draft v1" yang disebut di file narasi itu **nggak ketemu**, jadi visual, teks layar, judul, caption, dan pin komen ditulis baru di tiap file episode.
+**Update 9 Des 2026: Part 9–16 jadi v2, ±90 detik per episode, gaya curhat** (permintaan user: "seakan gua bercerita dan curhat ke penonton"). Part 8 tetap v1 (45 dtk, videonya udah jadi). Draf v1 · 7 Desember 2026. Sumber: narasi buatan lu (`BAHAN-CERITA/SULUNG-BABAK2-DIA-narasi-v2-emosional.md`) + jawaban D1–D23 (`BAHAN-CERITA/03-SULUNG-BABAK-2-DIA.txt`). File "draft v1" yang disebut di file narasi itu **nggak ketemu**, jadi visual, teks layar, judul, caption, dan pin komen ditulis baru di tiap file episode.
 
 **Pertanyaan besar:** gimana rasanya jadi orang yang nyakitin orang yang lu sayang?
 **Aturan babak:** kesalahan ada di gua. "Dia" dan mantan nggak dijadiin penjahat. "Dia" nggak pernah kelihatan wajahnya, nggak dikasih nama. Mulut "dia" cuma ngucapin kalimat asli dari D14 & D17. Kota nggak disebut (tetap "luar kota"). Nggak ada detail fisik/intim.

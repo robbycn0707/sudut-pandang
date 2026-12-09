@@ -15,7 +15,7 @@ Akun faceless **@sudutpandang** (TikTok, Reels, Shorts): seri animasi emosional 
 
 ## Yang udah jadi
 - Karakter, foto profil, banner & watermark YouTube (`KARAKTER/`).
-- Naskah SULUNG Ep 1–16 + script ElevenLabs (`NASKAH/`, `NASKAH/ELEVENLABS/`). Babak 2 punya ringkasan `NASKAH/SULUNG-BABAK2-00-RINGKASAN.md`.
+- Naskah SULUNG Ep 1–16 + script ElevenLabs (Part 9–16 versi v2 ±90 dtk gaya curhat, 9 Des 2026) (`NASKAH/`, `NASKAH/ELEVENLABS/`). Babak 2 punya ringkasan `NASKAH/SULUNG-BABAK2-00-RINGKASAN.md`.
 - Video Ep 1–9 (komposisi `SULUNG-EpXX-Musik` / `-TanpaMusik` di `VIDEO/src/Root.tsx`, adegan di `VIDEO/src/scenes/`). Hasil render di `VIDEO/out/` (nggak ikut ke GitHub).
 
 ## Masalah + solusi
@@ -27,7 +27,8 @@ Akun faceless **@sudutpandang** (TikTok, Reels, Shorts): seri animasi emosional 
 - Framing karakter kepotong → selalu cek frame (`scripts/cek-frame.mjs`) + contact sheet sebelum render full.
 
 ## Langkah berikutnya
-- Video Part 10 (nunggu audio dari user). **Kredit ElevenLabs tinggal ±849 karakter** (per 7 Des 2026).
+- User cek naskah v2 Part 9–16 (coret [USULAN] yang nggak cocok, jawab [TANYA]).
+- Generate ulang audio Part 9 (v2), lalu video Part 9 dibikin ulang ±95 dtk. Lanjut Part 10 dst. **Kredit ElevenLabs tinggal ±849 karakter** (per 7 Des 2026).
 - Keputusan terbuka Babak 2: adik-adik bisa nonton (Part 12+), cara nanganin komen negatif, medali wisuda di Part 15.
 - Babak 3 (Berangkat) nunggu `BAHAN-CERITA/04-SULUNG-BABAK-3-BERANGKAT.txt`.
 

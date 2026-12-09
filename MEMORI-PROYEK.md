@@ -26,7 +26,7 @@ Tujuan utama: penonton **merasa terikat secara emosional** ("ini gua banget") da
 |---|---|
 | Platform | TikTok, Instagram Reels, YouTube Shorts |
 | Format | Vertikal **9:16, 1080×1920, 30fps, MP4 (H.264)** |
-| Durasi | **45–90 detik per episode**, dibikin seri (bukan satu video panjang) |
+| Durasi | **Mulai SULUNG Part 9: rata-rata ±90 detik (1,5 menit)** per episode, gaya curhat/bercerita ke penonton (keputusan user 9 Des 2026). Sebelumnya 45–90 dtk. Tetap dibikin seri |
 | Biaya | **100% gratis.** Tanpa Creative Claw dan Higgsfield (keduanya pakai kredit) |
 | Gaya | **Doodle yang "naik kelas"**, bukan anime. User sempat tanya soal anime, tapi doodle dipertahankan (alasannya di bagian 9) |
 | Visual | Digambar pakai **kode SVG**, dianimasikan dengan **Remotion**, di-render di laptop user |
@@ -336,6 +336,8 @@ User memutuskan bikin **akun baru** (27 Nov 2026). Kerangka lengkap ada di **`SE
 - Adegan: kamar malam, muka gua kena cahaya HP + "PESAN TERKIRIM: 0" → layar foto lama 2021, jempol nyaris ke ikon hati, "!!!", HP dilempar ke kasur → kampus bertiang, dia jalan jauh, gua ngintip dari balik pohon → "JUJUR DI KOMEN" → kalender sobek (setahun kemudian) → layar DM: ketik "hai", hapus, ketik "Nonton bareng, yuk?", Terkirim ✓ → gua beku, lingkaran detak jantung → balesan masuk (disensor) → gua baca "1x 2x 3x", senyum lebar → bioskop, gua malu di sebelah siluet dia → tangan gua kaku di sandaran (keringet) → balik ke kamar (loop).
 - Musik Shorts: **Avner Kelmer – Sugar Cubes** (lucu-manis) sampai "Terkirim", sepi pas nunggu, **MooveKa** dari "Dia bales".
 - Hasil: `VIDEO/out/SULUNG-Ep09-musik-FINAL.mp4` dan `SULUNG-Ep09-tanpa-musik-FINAL.mp4`.
+
+**Naskah Part 9–16 v2, ±90 detik (9 Des 2026, nunggu dicek user):** user minta rata-rata 1,5 menit biar kayak curhat ke penonton. `NASKAH/SULUNG-EP09`–`EP16.md` + `ELEVENLABS/EP09`–`EP16` ditulis ulang (±190–220 kata, ±1.500–1.800 karakter per episode; total ±12.650 karakter). Hook, judul, caption, pin dari v1 tetap. Tambahan isi diambil dulu dari jawaban asli (D4–D23, sifat "gua yang dulu" overthinking/people pleaser), kalimat perasaan baru ditandai [USULAN], plus daftar [TANYA] opsional (film first date, kalimat pas nembak, jarak first date→jadian, dll). Part 9–10 tetap Versi B, 11+ Versi A. D20 (ortu kecewa, adik-adik nggak tau) sengaja nggak masuk Part 16 (cuma kalimat cadangan). Medali dihapus dari Part 15 (biar tetap pertama di Part 19). **Video Part 9 yang udah jadi masih versi 35 dtk**, perlu dibikin ulang kalau audio v2 ada. Kredit ElevenLabs gratis ±10.000/bulan ≈ 6 episode v2 per bulan. Generator tabel: scratchpad `narasi90/gen.py` (sementara).
 
 **Backup GitHub (8 Des 2026):** proyek ini repo git, remote `origin` = `robbycn0707/Akun-Muriz` (private), branch `main`. Auto-push jalan lewat Stop hook global (`~/.claude/hooks/auto-push.ps1`) tiap Claude selesai jawab, cuma kalau ada file `.autopush` di root. **Nggak ikut di-push** (`.gitignore`): foto asli `KARAKTER/*.jpeg`, `SOUND/`, `REFERENSI/`, `BAHAN AUDIO/`, `VIDEO/node_modules/`, `VIDEO/out/`, semua mp3/mp4/wav/m4a. `BAHAN-CERITA/` (isinya pribadi) ikut ke repo private. `VIDEO/.git` bawaan Remotion (kosong) diganti nama jadi `VIDEO/.git-bawaan-remotion`. Riwayat kerja ringkas ada di `CATATAN.md`. Matiin auto-push: hapus `.autopush`.
 
