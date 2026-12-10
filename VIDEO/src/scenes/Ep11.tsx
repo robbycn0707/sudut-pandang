@@ -1,8 +1,9 @@
 // SULUNG Part 11 — "Di tengah konser kampus" (naskah v3, pola recut audit 10 Des: ±45 dtk, frame 1 teks besar + gerakan,
 // sudut anak sulung, loop). Babak 2 DIA, dunia 2D.
 // Narasi: public/ep11/narasi.mp3 = BAHAN AUDIO/SULUNG - EPS 11.mp3, digenerate Claude 10 Des 2026 di ElevenLabs akun user,
-// suara "Ricky - Soft & Authentic Indonesian" (Eleven v4), take 2 dari 2 (paling persis naskah, volume rata ±−23 dB).
-// Waktu video: +1,2 dtk jeda sebelum "Dan dia... nerima gua" (audio 25,2), +0,6 dtk lampu mati sebelum "Dan ternyata" (audio 37,27).
+// suara "Ricky - Soft & Authentic Indonesian" (Eleven v4), **take 1 (Generation 1), pilihan user**. Dinaikin +1,5 dB (15–25) & +2 dB (33+).
+// Waktu video: +0,7 dtk di jeda alami 1,5 dtk sebelum "Dan dia... nerima gua" (audio 25,7), +0,6 dtk lampu mati sebelum "Dan ternyata" (audio 37,8).
+// Konstanta adegan ditulis dalam waktu take 2 lalu dipetain ke take 1 lewat M(); subtitle & narasi pakai waktu take 1 langsung (V1).
 // Sound: rekaman asli dari folder SOUND (band konser = Ikoliks – Get That Feeling diredam biar kedengeran dari kerumunan,
 // jadian = Lance Conrad – Happily Ever After).
 import React from "react";
@@ -16,13 +17,20 @@ import { Butiran, Gelembung, Halus, halus, useT, Vignette } from "../tiga/efek";
 import { clamp, f, FPS, type Frasa, PenandaWaktu, Subtitle, TEBAL, buatPotongan, buatSuara } from "../tiga/kit";
 
 export const EP11_FPS = FPS;
-export const EP11_FRAMES = 1365; // 45,5 detik
+export const EP11_FRAMES = 1360; // 45,3 detik
 
-const J1 = 25.2;
-const J2 = 37.27;
-const JEDA1 = 1.2;
+const J1 = 25.7;
+const J2 = 37.8;
+const JEDA1 = 0.7;
 const JEDA2 = 0.6;
-const V = (a: number) => (a < J1 ? a : a < J2 ? a + JEDA1 : a + JEDA1 + JEDA2);
+/** waktu audio take 1 → waktu video */
+const V1 = (a: number) => (a < J1 ? a : a < J2 ? a + JEDA1 : a + JEDA1 + JEDA2);
+// titik pasangan awal kalimat: take 2 → take 1
+const P2 = [0, 3.01, 5.26, 7.03, 10.12, 11.55, 14.27, 15.78, 19.19, 20.91, 23.25, 25.2, 25.79, 28.15, 30.59, 32.82, 35.37, 37.27, 37.48, 38.79, 40.81, 42.61, 44];
+const P1 = [0, 3.09, 5.44, 7.21, 10.12, 11.56, 14.17, 15.55, 19.0, 20.74, 23.4, 25.7, 26.43, 28.77, 31.23, 33.33, 35.86, 37.8, 38.03, 39.22, 41.29, 43.12, 44.5];
+const M = (a: number) => interpolate(a, P2, P1, { extrapolateLeft: "clamp", extrapolateRight: "extend" });
+/** konstanta adegan (waktu take 2) → waktu video */
+const V = (a: number) => V1(M(a));
 
 const { gain, Sfx } = buatSuara("ep11/sfx", {
   "jantung.mp3": -17.1, "kilau.mp3": -26.1, "motor.mp3": -15.7, "musik-jadian.m4a": -17.2, "musik-konser.m4a": -18.2,
@@ -30,27 +38,27 @@ const { gain, Sfx } = buatSuara("ep11/sfx", {
 });
 
 const FRASA: Frasa[] = [
-  // kalimat 1 jadi teks besar frame 1 (subtitle dimatiin)
-  ["dari kecil gua biasa ngalah.", 3.01, 4.78],
-  ["bilang \"gapapa kok\".", 5.26, 6.69],
-  ["tapi malam itu, di tengah konser kampus...", 7.03, 9.71],
-  ["gua minta satu hal.", 10.12, 11.12],
-  ["dari siang gua latihan ngomong di depan cermin.", 11.55, 14.03],
-  ["gagal mulu.", 14.27, 15.38],
-  ["malamnya, tiap mau ngomong... ketutup sorakan.", 15.78, 18.82],
-  ["ribuan orang teriak.", 19.19, 20.51],
-  ["yang gua denger cuma jantung gua sendiri.", 20.91, 22.86],
-  ["akhirnya gua bilang.", 23.25, 24.75],
-  ["dan dia... nerima gua.", 25.79, 27.69],
-  ["hari itu, kebahagiaan gua mulai.", 28.15, 30.35],
-  ["gua nggak berhenti senyum sampai pulang.", 30.59, 32.44],
-  ["malam itu gua janji sama diri gua sendiri:", 32.82, 35.0],
-  ["gua nggak bakal ngerusak ini.", 35.37, 37.06],
-  ["dan ternyata...", 37.48, 38.36],
-  ["gua juga yang ngelanggar janji itu.", 38.79, 40.47],
-  ["...dan gua belum selesai cerita.", 40.81, 42.61],
+  // kalimat 1 jadi teks besar frame 1 (subtitle dimatiin). Waktu = take 1.
+  ["dari kecil gua biasa ngalah.", 3.09, 4.97],
+  ["bilang \"gapapa kok\".", 5.44, 6.7],
+  ["tapi malam itu, di tengah konser kampus...", 7.21, 9.75],
+  ["gua minta satu hal.", 10.12, 11.18],
+  ["dari siang gua latihan ngomong di depan cermin.", 11.56, 13.91],
+  ["gagal mulu.", 14.17, 15.17],
+  ["malamnya, tiap mau ngomong... ketutup sorakan.", 15.55, 18.64],
+  ["ribuan orang teriak.", 19.0, 20.32],
+  ["yang gua denger cuma jantung gua sendiri.", 20.74, 22.93],
+  ["akhirnya gua bilang.", 23.4, 24.94],
+  ["dan dia... nerima gua.", 26.43, 28.31],
+  ["hari itu, kebahagiaan gua mulai.", 28.77, 30.94],
+  ["gua nggak berhenti senyum sampai pulang.", 31.23, 32.97],
+  ["malam itu gua janji sama diri gua sendiri:", 33.33, 35.49],
+  ["gua nggak bakal ngerusak ini.", 35.86, 37.57],
+  ["dan ternyata...", 38.03, 38.82],
+  ["gua juga yang ngelanggar janji itu.", 39.22, 40.86],
+  ["...dan gua belum selesai cerita.", 41.29, 43.12],
 ];
-const POTONGAN = buatPotongan(FRASA, V);
+const POTONGAN = buatPotongan(FRASA, V1);
 const kuning = (t: string) => ["NGALAH.", "GAPAPA", "SATU HAL.", "GAGAL", "NERIMA", "JANJI", "NGERUSAK", "NGELANGGAR"].some((k) => t.includes(k));
 
 const GUA = { kacamata: true, baju: "#F4F1EA", celana: "#3E5C80" } as const;
@@ -235,8 +243,8 @@ const AdeganJanji: React.FC = () => {
 // ------------------------------------------------------------------ KOMPOSISI
 export const Ep11: React.FC<{ musik: boolean }> = ({ musik }) => {
   const AKHIR = EP11_FRAMES / FPS;
-  const lampuMati = (T: number) => (T > V(J2) - 0.35 ? 4 : 5);
-  const redupAkhir = (T: number) => halus(V(J2) - 0.35, V(38.4), T) * 0.85;
+  const lampuMati = (T: number) => (T > V1(J2) - 0.35 ? 4 : 5);
+  const redupAkhir = (T: number) => halus(V1(J2) - 0.35, V(38.4), T) * 0.85;
   const gelap = (T: number) => interpolate(T, [AKHIR - 0.4, AKHIR], [0, 1], clamp);
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
@@ -250,8 +258,8 @@ export const Ep11: React.FC<{ musik: boolean }> = ({ musik }) => {
       </Halus>
       <Halus dari={V(25.7)} sampai={V(28.1)} masuk={0}><AdeganNerima /></Halus>
       <Halus dari={V(28.1)} sampai={V(32.75)} masuk={0.35}><AdeganPulang /></Halus>
-      <Halus dari={V(32.75)} sampai={V(J2) - 0.4} masuk={0.4}><AdeganJanji /></Halus>
-      <Halus dari={V(J2) - 0.4} sampai={V(40.7)} masuk={0.3}><AdeganKonser dari={V(J2) - 0.4} z0={1.2} z1={1.05} lampu={lampuMati} redup={redupAkhir} /></Halus>
+      <Halus dari={V(32.75)} sampai={V1(J2) - 0.4} masuk={0.4}><AdeganJanji /></Halus>
+      <Halus dari={V1(J2) - 0.4} sampai={V(40.7)} masuk={0.3}><AdeganKonser dari={V1(J2) - 0.4} z0={1.2} z1={1.05} lampu={lampuMati} redup={redupAkhir} /></Halus>
       <Halus dari={V(40.7)} sampai={AKHIR} masuk={0.5}><AdeganKonser dari={V(40.7)} z0={1.0} z1={1.35} /></Halus>
       <AbsoluteFill style={{ background: "#000", opacity: 0 }} />
 
@@ -269,10 +277,10 @@ export const Ep11: React.FC<{ musik: boolean }> = ({ musik }) => {
       <Sequence durationInFrames={f(J1)} layout="none">
         <Audio src={staticFile("ep11/narasi.mp3")} trimAfter={f(J1)} />
       </Sequence>
-      <Sequence from={f(V(J1))} durationInFrames={f(J2) - f(J1)} layout="none">
+      <Sequence from={f(V1(J1))} durationInFrames={f(J2) - f(J1)} layout="none">
         <Audio src={staticFile("ep11/narasi.mp3")} trimBefore={f(J1)} trimAfter={f(J2)} />
       </Sequence>
-      <Sequence from={f(V(J2))} layout="none">
+      <Sequence from={f(V1(J2))} layout="none">
         <Audio src={staticFile("ep11/narasi.mp3")} trimBefore={f(J2)} />
       </Sequence>
 
@@ -299,10 +307,10 @@ export const Ep11: React.FC<{ musik: boolean }> = ({ musik }) => {
             }} />
           </Sequence>
           {/* jadian sampai janji: Happily Ever After, mati pas lampu mati */}
-          <Sequence from={f(V(26.5))} durationInFrames={f(V(J2) + 0.4 - V(26.5))} layout="none">
+          <Sequence from={f(V(26.5))} durationInFrames={f(V1(J2) + 0.4 - V(26.5))} layout="none">
             <Audio src={staticFile("ep11/sfx/musik-jadian.m4a")} volume={(fr) => {
               const t = V(26.5) + fr / FPS;
-              return gain("musik-jadian.m4a", -36) * interpolate(t, [V(26.5), V(27.0), V(35.0), V(J2) - 0.3, V(J2) + 0.4], [0, 1, 1, 0.6, 0], clamp);
+              return gain("musik-jadian.m4a", -36) * interpolate(t, [V(26.5), V(27.0), V(35.0), V1(J2) - 0.3, V1(J2) + 0.4], [0, 1, 1, 0.6, 0], clamp);
             }} />
           </Sequence>
           {/* loop: band konser masuk lagi pelan di detik terakhir */}
