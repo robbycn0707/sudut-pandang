@@ -1,51 +1,50 @@
-# EP 16 · ElevenLabs — "Playlist yang gua nyanyiin sendirian" (v2, ±90 detik)
+# EP 16 · ElevenLabs — "Playlist yang gua nyanyiin sendirian" (v3, ±47 detik)
 
-Naskah lengkap: `NASKAH/SULUNG-EP16.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–9) · Target narasi ±83 detik · **±1572 karakter**
+Naskah lengkap: `NASKAH/SULUNG-EP16.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–10) · **±822 karakter**
 
-> v2: dipanjangin jadi ±1,5 menit, gaya curhat. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
+> v3: dipendekin jadi ±45–50 dtk ngikutin audit 10 Des. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
 
-## Blok narasi (copy semua isi kotak)
+## Blok narasi, versi Hook A (copy semua isi kotak)
 
 ```
-[softly, melancholic] Playlist ini isinya lagu-lagu dia. [short pause] Gua dengerin tiap hari.
+[quietly, firm] Anak pertama nggak boleh kelihatan hancur.
 
-[calm] Abis wisuda, awalnya gua terima. Gua pikir gua kuat.
+[calm] Jadi abis wisuda, gua bilang ke diri sendiri: gua kuat.
 
-[softly] Tapi lama-lama, sepinya kerasa. Hari-hari yang biasanya selalu ada dia... sekarang gua jalanin sendiri.
+[softly] Tapi lama-lama, sepinya kerasa.
 
-[softly] Naik motor sendirian, gua puter lagu-lagu yang dulu kita nyanyiin bareng. [short pause] Bedanya, sekarang cuma gua yang nyanyi.
+[softly] Naik motor sendirian, gua puter lagu-lagu yang dulu kita nyanyiin bareng.
 
-[quietly] Kursi belakangnya kosong.
+[quietly] Bedanya, sekarang cuma gua yang nyanyi. [short pause] Kursi belakangnya kosong.
 
-[softly] Lagu-lagu kesukaan dia gua jadiin satu playlist. Yang ini. Gua puter terus... kayak orang yang nggak mau lupa.
+[heavy] Rasa bersalah. Penyesalan. Dan isi hati yang nggak pernah bisa gua omongin.
 
-[heavy] Rasa bersalah. Penyesalan. [short pause] Dan isi hati yang nggak pernah bisa gua omongin.
+[reflective] Kalaupun dijalanin lagi... rasanya nggak bakal sama.
 
-[gently] Pernah dengerin playlist seseorang, cuma biar ngerasa deket? Tulis di komen.
+[softly, emotional] Kalau gua bisa ngomong satu hal ke dia: maaf. [short pause] Dan makasih... buat semuanya.
 
-[reflective] Gua sadar satu hal. Kalaupun dijalanin lagi... rasanya nggak bakal sama.
+[long pause]
 
-[sincere] Gua tau gua salah. Gua tau gua nyia-nyiain orang yang sayang sama gua. Dan yang gua sayang.
+[calm, hopeful] Hidup jalan ke depan. [short pause] Bukan ke belakang.
 
-[calm, hopeful] Tapi hidup jalan ke depan. [short pause] Bukan ke belakang. Jadi lebih baik gua tetap natap ke depan... dan terus melangkah.
-
-[softly, emotional] Kalau gua bisa ngomong satu hal ke dia... [short pause] maaf. Sebesar-besarnya.
-
-[warmly, emotional] Dan makasih... buat semuanya.
-
-[warmly] Ketemu dia itu salah satu pelajaran paling berharga di hidup gua.
-
-[hopeful, softly] Dan itu salah satu alasan gua pengin mulai lagi dari nol. Lembaran baru. [short pause] Gua yang baru. Nata hidup lagi dari nol, modal semua pelajaran yang gua dapet selama dua puluh empat tahun ini.
+[warmly, determined] Gua pengin mulai lagi dari nol. Buat Ayah, Mama, dan empat adik gua.
 
 [softly] ...dan gua belum selesai cerita.
 ```
 
+## Versi Hook B (buat tes kedua)
+
+Ganti 2 baris pertama blok A dengan 2 baris ini, sisanya sama. Durasi jadi ±50 dtk.
+
+```
+[softly, melancholic] Playlist ini isinya lagu-lagu dia. [short pause] Gua dengerin tiap hari.
+
+[quietly, firm] Anak pertama nggak boleh kelihatan hancur. [short pause] Jadi abis wisuda, gua bilang ke diri sendiri: gua kuat.
+```
+
 ## Yang dicek pas dengerin
 
-- Hook (baris pertama): generate 2–3 versi, ini kunci 2 detik pertama.
-- Tempo: ini curhat, bukan baca berita. Kalau kecepetan, turunin *Speed* dikit (0,9–0,95).
-- Ajakan komen: santai kayak ke temen, bukan nada jualan.
-- Kalimat paling berat (yang ada `[long pause]` sebelumnya): pelan, nggak dibuat-buat.
-- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering jadi kekecilan. Kalau iya, bilang aja, gua naikin pas bikin video.
-- Teksnya panjang (±1.500 karakter). Kalau hasilnya aneh di tengah, generate per 2–3 paragraf terus kirim semua potongannya, nanti gua sambung.
+- Baris pertama: generate 2–3 take, ini kunci detik pertama (data audit: penonton cabut di 0:01).
+- `[long pause]` sering nggak kebaca (Part 10 cuma jadi ±0,5 dtk). Gapapa, senyapnya gua bikin di video.
+- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering kekecilan, nanti gua ratain pas bikin video.
 - Penutup nadanya sama persis kayak episode lain.

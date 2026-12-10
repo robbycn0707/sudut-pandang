@@ -1,25 +1,23 @@
-# EP 11 · ElevenLabs — "Di tengah konser kampus" (v2, ±90 detik)
+# EP 11 · ElevenLabs — "Di tengah konser kampus" (v3, ±46 detik)
 
-Naskah lengkap: `NASKAH/SULUNG-EP11.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–9) · Target narasi ±84 detik · **±1581 karakter**
+Naskah lengkap: `NASKAH/SULUNG-EP11.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–10) · **±843 karakter**
 
-> v2: dipanjangin jadi ±1,5 menit, gaya curhat. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
+> v3: dipendekin jadi ±45–50 dtk ngikutin audit 10 Des. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
 
-## Blok narasi (copy semua isi kotak)
+## Blok narasi, versi Hook A (copy semua isi kotak)
 
 ```
-[warmly, excited] Di tengah konser kampus... [short pause] gua nembak dia.
+[warmly, confessing] Anak pertama jarang minta apa-apa.
 
-[amused] Bukan di kafe. Bukan di tempat sepi yang romantis. Di tengah ribuan orang teriak.
+[softly] Dari kecil gua biasa ngalah. [short pause] Bilang "gapapa kok".
 
-[casual] Gua udah lama jalan sama dia. Nonton bareng. Nyanyi di motor. Ketawa bareng. [short pause] Tapi gua belum pernah bilang apa-apa.
+[warmly] Tapi malam itu, di tengah konser kampus... [short pause] gua minta satu hal.
 
-[amused] Jadi dari siang, gua latihan ngomong di depan cermin. Gagal mulu. Kalimatnya kepanjangan. Terus kependekan. [short pause] Terus muka gua merah sendiri. Bahkan pas jalan ke konser, kalimatnya gua ulang-ulang terus di kepala.
+[amused] Dari siang gua latihan ngomong di depan cermin. Gagal mulu.
 
-[playful] Malamnya, di konser. Tiap gua mau ngomong, ketutup sorakan. Buka mulut... wooo. [short pause] Coba lagi... band-nya mulai lagu baru.
+[playful] Malamnya, tiap mau ngomong... ketutup sorakan.
 
-[casual, warmly] Lu pernah nembak, atau ditembak, di mana? Cerita di komen. [short pause] Makin random makin bagus.
-
-[softly] Terus ada satu detik... semua suara kayak ilang. Ribuan orang teriak. Yang gua denger cuma jantung gua sendiri.
+[softly] Ribuan orang teriak. Yang gua denger cuma jantung gua sendiri.
 
 [softly, nervous] Akhirnya gua bilang.
 
@@ -29,25 +27,26 @@ Naskah lengkap: `NASKAH/SULUNG-EP11.md` · Suara: **Den - expressive, clear, smo
 
 [warmly, happy] Hari itu, kebahagiaan gua mulai. Gua nggak berhenti senyum sampai pulang.
 
-[reflective] Kalau gua inget malam itu sekarang, gua masih bisa ngerasain deg-degannya. [short pause] Dan gua juga inget satu hal lagi.
-
 [softly, sincere] Malam itu gua janji sama diri gua sendiri: gua nggak bakal ngerusak ini.
 
-[softly] Gua yang paling tau rasanya nunggu setahun. Gua yang paling tau susahnya dapetin dia.
-
-[long pause]
-
-[quietly, regretful] Dan ternyata... gua juga yang ngelanggar janji itu.
+[quietly, regretful] Dan ternyata... [short pause] gua juga yang ngelanggar janji itu.
 
 [softly] ...dan gua belum selesai cerita.
 ```
 
+## Versi Hook B (buat tes kedua)
+
+Ganti 3 baris pertama blok A dengan 2 baris ini, sisanya sama.
+
+```
+[warmly, excited] Di tengah konser kampus... [short pause] gua nembak dia.
+
+[softly] Dari kecil gua biasa ngalah. [short pause] Bilang "gapapa kok". [short pause] Malam itu, pertama kali gua minta sesuatu buat diri gua sendiri.
+```
+
 ## Yang dicek pas dengerin
 
-- Hook (baris pertama): generate 2–3 versi, ini kunci 2 detik pertama.
-- Tempo: ini curhat, bukan baca berita. Kalau kecepetan, turunin *Speed* dikit (0,9–0,95).
-- Ajakan komen: santai kayak ke temen, bukan nada jualan.
-- Kalimat paling berat (yang ada `[long pause]` sebelumnya): pelan, nggak dibuat-buat.
-- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering jadi kekecilan. Kalau iya, bilang aja, gua naikin pas bikin video.
-- Teksnya panjang (±1.500 karakter). Kalau hasilnya aneh di tengah, generate per 2–3 paragraf terus kirim semua potongannya, nanti gua sambung.
+- Baris pertama: generate 2–3 take, ini kunci detik pertama (data audit: penonton cabut di 0:01).
+- `[long pause]` sering nggak kebaca (Part 10 cuma jadi ±0,5 dtk). Gapapa, senyapnya gua bikin di video.
+- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering kekecilan, nanti gua ratain pas bikin video.
 - Penutup nadanya sama persis kayak episode lain.

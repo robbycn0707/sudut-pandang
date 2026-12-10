@@ -29,6 +29,7 @@ Akun faceless **@sudutpandang** (TikTok, Reels, Shorts): seri animasi emosional 
 - Framing karakter kepotong → selalu cek frame (`scripts/cek-frame.mjs`) + contact sheet sebelum render full.
 
 ## Langkah berikutnya
+- Audit 10 Des: durasi balik ke ±45–50 dtk. Part 10 recut (`NASKAH/SULUNG-EP10-recut.md`) + Part 11–16 v3 udah ditulis, nunggu dicek user.
 - User cek naskah v2 Part 9–16 (coret [USULAN] yang nggak cocok, jawab [TANYA]).
 - Generate ulang audio Part 9 (v2), lalu video Part 9 dibikin ulang ±95 dtk. Lanjut Part 10 dst. **Kredit ElevenLabs tinggal ±849 karakter** (per 7 Des 2026).
 - Keputusan terbuka Babak 2: adik-adik bisa nonton (Part 12+), cara nanganin komen negatif, medali wisuda di Part 15.

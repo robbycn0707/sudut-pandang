@@ -1,57 +1,50 @@
-# EP 14 · ElevenLabs — "Kok abang tega sih?" (v2, ±90 detik)
+# EP 14 · ElevenLabs — "Kok abang tega sih?" (v3, ±45 detik)
 
-Naskah lengkap: `NASKAH/SULUNG-EP14.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–9) · Target narasi ±81 detik · **±1484 karakter**
+Naskah lengkap: `NASKAH/SULUNG-EP14.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–10) · **±775 karakter**
 
-> v2: dipanjangin jadi ±1,5 menit, gaya curhat. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
+> v3: dipendekin jadi ±45–50 dtk ngikutin audit 10 Des. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
 
-## Blok narasi (copy semua isi kotak)
+## Blok narasi, versi Hook A (copy semua isi kotak)
 
 ```
 [softly, voice breaking] Kok abang tega sih?
 
-[quietly] Itu kalimat yang sampai sekarang masih kedengeran di kepala gua.
-
 [calm, heavy] Dia buka HP gua. Chat itu masih ada.
 
-[quietly] Gua bahkan lupa ngehapus. Bukan karena berani. Ketemunya spontan, dan buat gua nggak ada apa-apa. Jadi gua lupa.
-
-[softly] Buat gua nggak berarti apa-apa. [short pause] Buat dia... segalanya.
+[quietly] Gua bahkan lupa ngehapus. Buat gua nggak berarti apa-apa. [short pause] Buat dia... segalanya.
 
 [quietly, emotional] Dia nangis. Sejadi-jadinya.
 
-[softly] Gua udah sering liat dia ketawa sampai sakit perut. Baru kali itu gua liat dia nangis kayak gitu.
+[softly] Di rumah, empat adik gua manggil gua "Abang".
 
-[quietly, emotional] Orang yang tiap hari manggil gua "abang"... nangis gara-gara abangnya sendiri.
+[quietly, emotional] Dan hari itu, orang yang manggil gua abang... nangis gara-gara abangnya sendiri.
 
 [long pause]
-
-[quietly] Gua berdiri di situ. Nggak bisa ngomong apa-apa.
 
 [softly, ashamed] Yang keluar dari mulut gua cuma... abang bisa jelasin.
 
-[quietly] Jelasin apa? Nggak ada penjelasan yang bisa bikin itu jadi bener.
+[quietly] Jelasin apa? Gua tau gua salah. Gua yang bodoh.
 
-[sincere, heavy] Gua tau. Gua salah. Gua yang bodoh.
+[emotional] Gua sayang dia dengan segenap jiwa gua. [short pause] Dan gua sendiri yang bikin dia nangis.
 
-[emotional] Padahal gua sayang sama dia dengan segenap jiwa gua. Gua udah nyerahin semuanya buat dia. Gua rela ngelakuin apa aja biar dia bahagia. [short pause] Dan gua sendiri yang bikin dia nangis kayak gitu.
-
-[softly, reflective] Gua inget setahun gua cuma berani ngeliatin dia dari jauh. Gua inget malam konser itu. Gua inget janji gua.
-
-[quietly] Semua itu... gua rusak sendiri.
-
-[long pause]
-
-[sincere, gently] Kalau lu di posisi dia... lu bakal maafin nggak? Jawab jujur aja. [short pause] Gua nggak bakal ngebela diri.
+[sincere, gently] Kalau lu di posisi dia... lu bakal maafin nggak?
 
 [softly] ...dan gua belum selesai cerita.
 ```
 
+## Versi Hook B (buat tes kedua)
+
+Ganti 3 baris pertama blok A ("Kok abang tega sih?", "Dia buka HP gua...", "Gua bahkan lupa ngehapus...") dengan 2 baris ini, sisanya sama.
+
+```
+[quietly] Gua bahkan lupa ngehapus chat-nya.
+
+[softly, voice breaking] Kok abang tega sih? [short pause] Itu yang dia bilang.
+```
+
 ## Yang dicek pas dengerin
 
-- Hook (baris pertama): generate 2–3 versi, ini kunci 2 detik pertama.
-- Tempo: ini curhat, bukan baca berita. Kalau kecepetan, turunin *Speed* dikit (0,9–0,95).
-- Ajakan komen: santai kayak ke temen, bukan nada jualan.
-- Kalimat paling berat (yang ada `[long pause]` sebelumnya): pelan, nggak dibuat-buat.
-- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering jadi kekecilan. Kalau iya, bilang aja, gua naikin pas bikin video.
-- Teksnya panjang (±1.500 karakter). Kalau hasilnya aneh di tengah, generate per 2–3 paragraf terus kirim semua potongannya, nanti gua sambung.
+- Baris pertama: generate 2–3 take, ini kunci detik pertama (data audit: penonton cabut di 0:01).
+- `[long pause]` sering nggak kebaca (Part 10 cuma jadi ±0,5 dtk). Gapapa, senyapnya gua bikin di video.
+- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering kekecilan, nanti gua ratain pas bikin video.
 - Penutup nadanya sama persis kayak episode lain.

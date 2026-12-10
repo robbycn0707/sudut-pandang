@@ -1,84 +1,77 @@
 # SULUNG · Part 13 — "Gua nggak bisa nolak"
 
-**Draf v2 · 9 Desember 2026: ±90 detik, gaya curhat.** Versi 45 detik (v1) masih ada di riwayat git. Diolah dari `BAHAN-CERITA/SULUNG-BABAK2-DIA-narasi-v2-emosional.md` (narasi buatan lu) + jawaban D2–D23 di `BAHAN-CERITA/03-SULUNG-BABAK-2-DIA.txt`. Pola Ep 7 v2: bisa ditonton berdiri sendiri, hook frame 1, tanpa kartu judul layar penuh (tag kecil pojok), ajakan komen di beat paling relate, "Part N" di ujung judul, loop ke frame 1.
-Skill: short-form-video-script + storytelling-and-narrative.
+**Draf v3 · 10 Desember 2026: pola recut audit 10 Des** (±45–50 dtk, frame 1 teks besar + gerakan, kalimat pertama ≤8 kata, sudut anak sulung, loop ke frame 1, 2 versi hook). Versi 90 dtk (v2) dan 45 dtk (v1) ada di riwayat git.
+Diolah dari `BAHAN-CERITA/03-SULUNG-BABAK-2-DIA.txt` + narasi buatan lu (`BAHAN-CERITA/SULUNG-BABAK2-DIA-narasi-v2-emosional.md`) + naskah v2.
+Skill: short-form-video-script + hook-writer + storytelling-and-narrative.
 
 | | |
 |---|---|
-| **Durasi** | ±84 detik (narasi ±84 dtk, perkiraan, final ngikut audio) |
+| **Durasi** | ±47 detik (97 kata, hitungan ±2,3 kata/dtk + jeda). Final ngikut audio |
 | **Versi narasi** | A |
-| **Fungsi** | Kesalahan dan sifat people pleaser. Nyambung ke "gapapa kok" Babak 1. Rasa bersalah yang disimpen sendiri |
+| **Fungsi** | Kesalahan + rasa bersalah yang disimpen sendiri. "Gapapa kok" Babak 1 ternyata nyakitin orang yang salah |
 | **Emosi** | Berat → bimbang → hangat sebentar (hujan) → bersalah |
-| **Warna** | Abu-abu dominan; adegan hujan nyuci motor satu-satunya yang masih berwarna tipis |
-| **Visual** | Dunia 2D vektor (style 2, `VIDEO/src/dua/Dunia2D.tsx`). "Dia" **nggak pernah kelihatan wajahnya**: siluet, dari belakang, ketutup cahaya, atau dipotong frame. |
+| **Warna** | Abu-abu; adegan hujan nyuci motor satu-satunya yang masih berwarna tipis |
+| **Visual** | Dunia 2D vektor (`VIDEO/src/dua/`). "Dia" **nggak pernah kelihatan wajahnya**. Mantan cuma siluet. |
 | **Penanda waktu** | *semester 7* |
-| **Sumber bahan** | D10, D11, D12 |
+| **Sumber bahan** | D10–D13 + Babak 1 |
 | **Script suara** | `ELEVENLABS/EP13-ELEVENLABS.md` |
 
-## 1. Tiga versi hook
+## 1. Dua versi hook
 
-| # | Mekanisme | Teks layar (frame 1) | Narasi | Visual 0–2 dtk |
+| | Hook A ← rekomendasi | Hook B |
+|---|---|---|
+| Kalimat pertama | "Gua tau itu salah. Dari detik pertama." (7 kata) | "Dia ketawa lepas. Dan gua diem." (6 kata) |
+| Teks layar frame 1 | **GUA TAU ITU SALAH. DARI DETIK PERTAMA.** | **DIA KETAWA LEPAS. DAN GUA DIEM.** |
+| Gerakan frame 1 | Lampu motor nyala mendadak di gelap, mesin bergetar, asap knalpot, kamera dorong maju ke muka gua | Hujan deras, cipratan air selang ke arah kamera, busa sabun beterbangan |
+| Mekanisme | Pengakuan + taruhan ("terus kenapa tetap lanjut?") | Momen spesifik + kontras |
+
+**Rekomendasi: Hook A.** Pengakuan paling jujur di babak ini, langsung ngebuka pertanyaan "kenapa tetap lanjut?" yang dijawab pakai sifat anak pertama.
+
+## 2. Tabel beat (versi Hook A)
+
+| Detik | Visual | Teks layar | VO | Suara |
 |---|---|---|---|---|
-| **A (dipakai)** | Pengakuan | **GUA TAU ITU SALAH. DARI DETIK PERTAMA.** | "Gua tau itu salah. Dari detik pertama." | Gua di atas motor yang mesinnya nyala, diem, nggak jalan |
-| **B** | Callback | **DARI KECIL GUA CUMA BISA BILANG "GAPAPA KOK".** | "Dari kecil gua cuma bisa bilang gapapa kok." | Kertas tempel kuning "gapapa kok" (aset Ep 7) |
-| **C** | Momen | **DIA KETAWA LEPAS. DAN GUA DIEM.** | "Dia ketawa lepas. Dan gua... diem." | Hujan, busa sabun, motor |
-
-## 2. Naskah
-
-Gaya v2: gua cerita langsung ke penonton, kayak curhat ke satu orang. Lebih banyak isi kepala gua waktu itu, lebih banyak detail dari jawaban lu, jeda dibiarin panjang. Detik di tabel ini perkiraan; detik final ngikut audio ElevenLabs.
-
-| Detik | Visual | Teks layar | Narasi | Suara |
-|---|---|---|---|---|
-| 0–4 | Malam abu-abu. Gua duduk di motor, helm di tangan | **GUA TAU ITU SALAH. DARI DETIK PERTAMA.** | "Gua tau itu salah. Dari detik pertama." | Mesin motor idle |
-| 4–8 | Close gua, natap kosong ke depan | **DAN GUA TETAP PERGI.** | [USULAN] "Gua nggak mau pura-pura nggak tau. Gua tau. Dan gua tetap pergi." | Idle |
-| 8–15 | Close: kunci udah nyala, kaki masih napak, gua nggak jalan. Lama | **MESIN UDAH NYALA. GUA DIEM LAMA BANGET.** | "Waktu itu gua udah di atas motor. Mesin udah nyala. Dan gua diem lama banget. Mikir." | Idle panjang |
-| 15–26 | Dua gelembung pikiran tarik-tarikan: "PULANG." vs "NGGAK ENAK.", terus satu tulisan kecil "cuma sebentar" | **CUMA SEBENTAR. NGGAK ADA APA-APA.** | [USULAN] "Di kepala gua ribut. Satu suara bilang: pulang. Satu lagi bilang: nggak enak, dia udah nungguin. Terus gua bilang ke diri gua sendiri: cuma sebentar. Nggak ada apa-apa." | Gelembung |
-| 26–34 | Kertas tempel kuning "gapapa kok" (Babak 1) nempel di spion, warnanya pudar | **DARI KECIL GUA CUMA BISA BILANG "GAPAPA KOK".** | "Dari kecil gua cuma bisa bilang "gapapa kok". Ngalah. Nggak enakan. Gua nggak mau nyakitin perasaan mantan gua." | Satu nada piano |
-| 34–37 | Close gua, kacamata kena lampu jalan | **GUA TAKUT NYAKITIN ORANG YANG SALAH.** | [USULAN] "Ternyata... gua takut nyakitin orang yang salah." | Piano |
-| 37–42 | Dua siluet duduk berjauhan di bangku umum (mantan tanpa wajah/detail), jarak kosong di tengah | **CUMA KETEMU SEKALI. NGGAK ADA RASA APA-APA.** | "Kita cuma ketemu sekali. Spontan. Nggak ada rasa apa-apa. Pulangnya, gua nggak mikirin apa-apa." | — |
-| 42–47 | HP gua: chat dari dia masuk, gua bales biasa aja | **TAPI GUA NGGAK CERITA KE DIA.** | "Tapi gua juga nggak cerita ke dia. Nggak sepatah kata pun." | Ting pelan |
-| 47–54 | Montase: chat, makan bareng, ketawa (warna abu tipis). Cuma gua yang ada awan kecil di atas kepala | **CUMA GUA YANG TAU.** | [USULAN] "Hari-hari jalan kayak biasa. Chat kayak biasa. Ketawa kayak biasa. Cuma gua yang tau ada yang nggak biasa." | Musik tipis |
-| 54–59 | Hujan sore. Gua & dia nyuci motor, busa sabun, cipratan air. Warna balik sedikit | **NYUCI MOTOR BARENG. HUJAN-HUJANAN.** | "Terus suatu hari, kita nyuci motor bareng. Hujan-hujanan. Basah semua. Ketawa-ketawa." | Hujan, air selang, musik hangat tipis |
-| 59–61 | Dia (dari belakang/samping, wajah ketutup rambut basah) ketawa, bahunya goyang | **DIA KETAWA LEPAS.** | "Dia ketawa lepas. Lepas banget." | Ketawa samar |
-| 61–63 | Gua berhenti, diem, selang di tangan | **DAN GUA... DIEM.** | "Dan gua... diem. Ngeliatin senyumnya." | Musik tipis |
-| 63–65 | Close tetesan hujan di kacamata gua | **KETAWA ORANG YANG NGGAK TAU APA-APA.** | [USULAN] "Ketawa orang yang nggak tau apa-apa." | Hujan |
-| 65–73 | Close gua, warna luntur lagi | **DI SITU GUA NGERASA BERSALAH BANGET.** | [USULAN] "Di situ gua ngerasa bersalah banget. Hujan bisa nutupin muka yang basah. Tapi nggak bisa nyuci rasa bersalah." | Musik mati, cuma hujan |
-| 73–77 | Gua nengok ke kamera. Pil komentar | **PERNAH NYIMPEN RASA BERSALAH SENDIRIAN?** | "Pernah nyimpen rasa bersalah sendirian? Lu nggak sendiri. Tulis di komen." | Hujan |
-| 77–79 | Gambar diam, hujan aja | — | (jeda) | Hujan |
-| 79–82 | Close HP di saku basah: chat itu masih ada di daftar | **DAN CHAT ITU... MASIH ADA DI HP GUA.** | "Dan chat itu... masih ada di HP gua." | Senyap |
-| 82–84 | Balik ke frame pertama (loop) | **...DAN GUA BELUM SELESAI CERITA.** | "...dan gua belum selesai cerita." | Senyap, loop |
+| 0.0–3.3 | **Frame 1:** gelap, lampu motor nyala mendadak, mesin bergetar, kamera dorong ke muka gua | **GUA TAU ITU SALAH. DARI DETIK PERTAMA.** | "Gua tau itu salah. Dari detik pertama." | Mesin nyala |
+| 3.5–9.5 | Close kaki masih napak, gua nggak jalan. Lama | **MESIN NYALA. GUA DIEM LAMA.** | "Malam itu gua udah di atas motor. Mesin nyala. Dan gua diem lama." | Idle panjang |
+| 9.7–14.0 | Post-it kuning "gapapa kok" nempel di spion, pudar | **DARI KECIL GUA BELAJAR NGALAH.** | "Dari kecil gua belajar ngalah. Bilang "gapapa kok". Nggak enakan." | Satu nada piano |
+| 14.2–17.3 | Siluet mantan jauh, tanpa wajah | — | "Gua nggak mau nyakitin perasaan mantan gua." | Piano |
+| 17.5–20.5 | Close gua, kacamata kena lampu jalan | **GUA TAKUT NYAKITIN ORANG YANG SALAH.** | [USULAN] "Ternyata... gua takut nyakitin orang yang salah." | — |
+| 20.7–27.1 | Dua siluet berjauhan di bangku umum, lalu HP gua: chat dari dia, gua bales biasa aja | **TAPI GUA NGGAK CERITA KE DIA.** | "Kita cuma ketemu sekali. Nggak ada rasa apa-apa. Tapi gua nggak cerita ke dia." | Ting pelan |
+| 27.3–30.8 | Hujan sore, busa sabun, cipratan. Warna balik sedikit | **NYUCI MOTOR BARENG. HUJAN-HUJANAN.** | "Terus suatu hari, kita nyuci motor bareng. Hujan-hujanan." | Hujan, selang, musik hangat tipis |
+| 31.0–33.9 | Dia ketawa (wajah ketutup rambut basah). Gua berhenti, selang di tangan | **DIA KETAWA LEPAS. DAN GUA DIEM.** | "Dia ketawa lepas. Dan gua... diem." | Ketawa samar |
+| 34.1–36.7 | Close tetesan hujan di kacamata gua | **KETAWA ORANG YANG NGGAK TAU APA-APA.** | [USULAN] "Ketawa orang yang nggak tau apa-apa." | Hujan |
+| 36.9–39.5 | Warna luntur lagi | **DI SITU GUA NGERASA BERSALAH.** | "Di situ gua ngerasa bersalah banget." | Musik mati, cuma hujan |
+| 39.7–40.9 | Hujan aja, gambar diam | — | (jeda) | Hujan |
+| 41.1–44.9 | Close HP di saku basah: chat itu masih ada | **CHAT ITU MASIH ADA DI HP GUA.** | "Dan chat itu... masih ada di HP gua." | Senyap |
+| 45.1–47.3 | **Loop:** gelap, lampu motor nyala lagi kayak frame 1 | **...DAN GUA BELUM SELESAI CERITA.** | "...dan gua belum selesai cerita." | Mesin nyala |
 
 **Tes tanpa suara:** baca kolom teks layar dari atas ke bawah, ceritanya harus tetap kebaca.
+**Ajakan komen:** nggak diucapin (hemat ±5 dtk), pindah ke pin komen.
 
 ## 3. Musik & efek suara (versi Shorts)
 
-Tanpa musik di awal (mesin idle), satu nada piano di "gapapa kok", hangat tipis cuma di adegan hujan, lalu mati.
-Musik ±−37 dB (standar Babak 2), efek suara −40 dB. Versi TikTok/Reels tanpa musik.
+Ikutin standar Part 10: rekaman asli dari folder `SOUND/` (nggak ada efek sintesis), musik ±−37 dB, efek suara −40 dB. Musik mati di jeda panjang sebelum kalimat paling berat. Versi TikTok/Reels tanpa musik.
 
 ## 4. Upload
 
-**Judul YouTube ("Part" di ujung):**
-1. `Gua Tau Itu Salah. Tapi Gua Nggak Bisa Nolak. | SULUNG Part 13` (rekomendasi)
-2. `Dia Ketawa Lepas. Dan Gua Diem. | SULUNG Part 13`
+**Judul YouTube ("Part" di akhir):**
+1. `Gua Tau Itu Salah. Tapi Gua Nggak Bisa Nolak | SULUNG Part 13` ← pasangan Hook A
+2. `Dia Ketawa Lepas. Dan Gua Diem. | SULUNG Part 13` ← pasangan Hook B
 
 **Caption TikTok/Reels:**
-> dari kecil gua cuma bisa bilang gapapa kok.
+> dari kecil gua belajar ngalah. bilang gapapa kok.
 > ternyata gua takut nyakitin orang yang salah.
 > hari itu kita nyuci motor bareng hujan-hujanan. dia ketawa lepas. gua diem.
 > (sulung, part 13)
 >
-> #sulung #rasabersalah #pov #ceritacinta #fyp
+> #anakpertama #anaksulung #sulung #rasabersalah #fyp
 
 **Komen pertama, langsung di-pin:** `Lu pernah nyimpen rasa bersalah sendirian? Lu nggak sendiri 🤍👇`
 
 ## 5. Yang perlu lu cek
 
-**[USULAN] = kalimat tambahan gua** (perasaan/tafsiran, bukan kejadian baru). Coret yang bukan suara lu, nanti gua hapus juga dari file ElevenLabs:
-- "Gua nggak mau pura-pura nggak tau. Gua tau. Dan gua tetap pergi."
-- "Di kepala gua ribut. Satu suara bilang: pulang. Satu lagi bilang: nggak enak, dia udah nungguin. Terus gua bilang ke diri gua sendiri: cuma sebentar. Nggak ada apa-apa."
+**[USULAN] = kalimat tambahan gua** (perasaan/tafsiran atau sudut anak sulung, bukan kejadian baru). Coret yang bukan suara lu:
 - "Ternyata... gua takut nyakitin orang yang salah."
-- "Hari-hari jalan kayak biasa. Chat kayak biasa. Ketawa kayak biasa. Cuma gua yang tau ada yang nggak biasa."
 - "Ketawa orang yang nggak tau apa-apa."
-- "Di situ gua ngerasa bersalah banget. Hujan bisa nutupin muka yang basah. Tapi nggak bisa nyuci rasa bersalah."
 
-- Mantan **nggak** digambar detail, cuma siluet tanpa wajah. Nggak ada adegan fisik/intim, sesuai etika di file bahan.
+- Mantan cuma siluet tanpa wajah. Nggak ada adegan fisik/intim.

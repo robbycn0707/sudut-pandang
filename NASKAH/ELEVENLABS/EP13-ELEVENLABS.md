@@ -1,41 +1,31 @@
-# EP 13 · ElevenLabs — "Gua nggak bisa nolak" (v2, ±90 detik)
+# EP 13 · ElevenLabs — "Gua nggak bisa nolak" (v3, ±47 detik)
 
-Naskah lengkap: `NASKAH/SULUNG-EP13.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–9) · Target narasi ±84 detik · **±1552 karakter**
+Naskah lengkap: `NASKAH/SULUNG-EP13.md` · Suara: **Den - expressive, clear, smooth** · Model: Eleven v4 (kayak Part 7–10) · **±826 karakter**
 
-> v2: dipanjangin jadi ±1,5 menit, gaya curhat. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
+> v3: dipendekin jadi ±45–50 dtk ngikutin audit 10 Des. Kalimat [USULAN] di naskah udah ikut di blok ini. Kalau ada yang lu coret, hapus juga barisnya di sini sebelum generate.
 
-## Blok narasi (copy semua isi kotak)
+## Blok narasi, versi Hook A (copy semua isi kotak)
 
 ```
 [quietly, serious] Gua tau itu salah. [short pause] Dari detik pertama.
 
-[sincere] Gua nggak mau pura-pura nggak tau. Gua tau. Dan gua tetap pergi.
+[softly] Malam itu gua udah di atas motor. Mesin nyala. [short pause] Dan gua diem lama.
 
-[softly] Waktu itu gua udah di atas motor. Mesin udah nyala. [short pause] Dan gua diem lama banget. Mikir.
+[softly] Dari kecil gua belajar ngalah. Bilang "gapapa kok". Nggak enakan.
 
-[thoughtful] Di kepala gua ribut. Satu suara bilang: pulang. Satu lagi bilang: nggak enak, dia udah nungguin. Terus gua bilang ke diri gua sendiri: cuma sebentar. Nggak ada apa-apa.
-
-[softly] Dari kecil gua cuma bisa bilang "gapapa kok". Ngalah. Nggak enakan. [short pause] Gua nggak mau nyakitin perasaan mantan gua.
+[softly] Gua nggak mau nyakitin perasaan mantan gua.
 
 [quietly, regretful] Ternyata... gua takut nyakitin orang yang salah.
 
-[calm] Kita cuma ketemu sekali. Spontan. Nggak ada rasa apa-apa. Pulangnya, gua nggak mikirin apa-apa.
+[calm] Kita cuma ketemu sekali. Nggak ada rasa apa-apa. [short pause] Tapi gua nggak cerita ke dia.
 
-[softly] Tapi gua juga nggak cerita ke dia. Nggak sepatah kata pun.
+[warmly] Terus suatu hari, kita nyuci motor bareng. Hujan-hujanan.
 
-[softly] Hari-hari jalan kayak biasa. Chat kayak biasa. Ketawa kayak biasa. [short pause] Cuma gua yang tau ada yang nggak biasa.
-
-[warmly] Terus suatu hari, kita nyuci motor bareng. Hujan-hujanan. Basah semua. Ketawa-ketawa.
-
-[softly, warmly] Dia ketawa lepas. Lepas banget.
-
-[quietly] Dan gua... diem. Ngeliatin senyumnya.
+[softly] Dia ketawa lepas. [short pause] Dan gua... diem.
 
 [quietly, emotional] Ketawa orang yang nggak tau apa-apa.
 
-[softly, emotional] Di situ gua ngerasa bersalah banget. Hujan bisa nutupin muka yang basah. [short pause] Tapi nggak bisa nyuci rasa bersalah.
-
-[gently] Pernah nyimpen rasa bersalah sendirian? Lu nggak sendiri. Tulis di komen.
+[softly, emotional] Di situ gua ngerasa bersalah banget.
 
 [long pause]
 
@@ -44,12 +34,19 @@ Naskah lengkap: `NASKAH/SULUNG-EP13.md` · Suara: **Den - expressive, clear, smo
 [softly] ...dan gua belum selesai cerita.
 ```
 
+## Versi Hook B (buat tes kedua)
+
+Taruh 2 baris ini di paling depan, terus lanjut dari "Gua tau itu salah..." dan buang baris "Dia ketawa lepas. Dan gua... diem." di tengah biar nggak dobel. Total jadi ±50 dtk.
+
+```
+[softly] Dia ketawa lepas. [short pause] Dan gua diem.
+
+[quietly] Karena gua tau sesuatu yang dia nggak tau.
+```
+
 ## Yang dicek pas dengerin
 
-- Hook (baris pertama): generate 2–3 versi, ini kunci 2 detik pertama.
-- Tempo: ini curhat, bukan baca berita. Kalau kecepetan, turunin *Speed* dikit (0,9–0,95).
-- Ajakan komen: santai kayak ke temen, bukan nada jualan.
-- Kalimat paling berat (yang ada `[long pause]` sebelumnya): pelan, nggak dibuat-buat.
-- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering jadi kekecilan. Kalau iya, bilang aja, gua naikin pas bikin video.
-- Teksnya panjang (±1.500 karakter). Kalau hasilnya aneh di tengah, generate per 2–3 paragraf terus kirim semua potongannya, nanti gua sambung.
+- Baris pertama: generate 2–3 take, ini kunci detik pertama (data audit: penonton cabut di 0:01).
+- `[long pause]` sering nggak kebaca (Part 10 cuma jadi ±0,5 dtk). Gapapa, senyapnya gua bikin di video.
+- **Cek volume per bagian.** Bagian `[softly]`/`[quietly]` sering kekecilan, nanti gua ratain pas bikin video.
 - Penutup nadanya sama persis kayak episode lain.
