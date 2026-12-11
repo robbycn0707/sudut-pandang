@@ -54,7 +54,7 @@ const Duduk: React.FC<{ x: number; jok: number; o: Pengendara; id: string; lutut
  * `rambut` 0..1 = rambut dia kebawa angin, `lampu` 0..1 = lampu depan nyala.
  */
 export const Motor2D: React.FC<{
-  x: number; y: number; skala?: number; putar?: number; gua: Pengendara; dia?: Pengendara; rambut?: number; lampu?: number; t?: number; id?: string; warna?: string;
+  x: number; y: number; skala?: number; putar?: number; gua?: Pengendara; dia?: Pengendara; rambut?: number; lampu?: number; t?: number; id?: string; warna?: string;
 }> = ({ x, y, skala = 1, putar = 0, gua, dia, rambut = 0.6, lampu = 0, t = 0, id = "m", warna = "#C8553D" }) => {
   const jok = -262;
   const Roda: React.FC<{ cx: number }> = ({ cx }) => (
@@ -104,7 +104,7 @@ export const Motor2D: React.FC<{
       <path d="M252 -362 L240 -428" stroke="#5D6168" strokeWidth={5} />
       <ellipse cx={236} cy={-440} rx={22} ry={16} fill="#BFD3E6" stroke={TINTA} strokeWidth={4} />
       <ellipse cx={262} cy={-318} rx={16} ry={20} fill={lampu > 0 ? "#FFF6C8" : "#F2F0E6"} stroke={TINTA} strokeWidth={4} />
-      <Duduk x={0} jok={jok} o={{ ...gua, tanganKanan: gua.tanganKanan ?? 1 }} id={`${id}-gua`} duaTangan />
+      {gua && <Duduk x={0} jok={jok} o={{ ...gua, tanganKanan: gua.tanganKanan ?? 1 }} id={`${id}-gua`} duaTangan />}
     </g>
   );
 };

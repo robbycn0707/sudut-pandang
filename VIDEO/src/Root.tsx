@@ -13,6 +13,7 @@ import { Ep09, EP09_FPS, EP09_FRAMES } from "./scenes/Ep09";
 import { Ep10, EP10_FPS, EP10_FRAMES } from "./scenes/Ep10";
 import { Ep11, EP11_FPS, EP11_FRAMES } from "./scenes/Ep11";
 import { Ep12, EP12_FPS, EP12_FRAMES } from "./scenes/Ep12";
+import { Ep13, EP13_FPS, EP13_FRAMES } from "./scenes/Ep13";
 import { Jakarta25D } from "./scenes/Jakarta25D";
 
 export const RemotionRoot: React.FC = () => {
@@ -97,6 +98,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="SULUNG-Ep11-TanpaMusik" component={Ep11} durationInFrames={EP11_FRAMES} fps={EP11_FPS} width={1080} height={1920} defaultProps={{ musik: false }} />
       <Composition id="SULUNG-Ep12-Musik" component={Ep12} durationInFrames={EP12_FRAMES} fps={EP12_FPS} width={1080} height={1920} defaultProps={{ musik: true }} />
       <Composition id="SULUNG-Ep12-TanpaMusik" component={Ep12} durationInFrames={EP12_FRAMES} fps={EP12_FPS} width={1080} height={1920} defaultProps={{ musik: false }} />
+      <Composition id="SULUNG-Ep13-Musik" component={Ep13} durationInFrames={EP13_FRAMES} fps={EP13_FPS} width={1080} height={1920} defaultProps={{ musik: true }} />
+      <Composition id="SULUNG-Ep13-TanpaMusik" component={Ep13} durationInFrames={EP13_FRAMES} fps={EP13_FPS} width={1080} height={1920} defaultProps={{ musik: false }} />
       {/* Banner channel YouTube (2560x1440) + versi cek area aman */}
       <Still id="Banner-YT" component={BannerYT} width={BANNER_W} height={BANNER_H} />
       <Still id="Banner-YT-Cek" component={BannerYTCek} width={BANNER_W} height={BANNER_H} />

@@ -367,6 +367,13 @@ User memutuskan bikin **akun baru** (27 Nov 2026). Kerangka lengkap ada di **`SE
 - Sound (rekaman asli `SOUND/`): ting notif, flashback, detak jantung, pop, klik, whoosh, petik biola. Musik Shorts: Lance Conrad – Happily Ever After (kilas balik sampai "nggak ada alasan"), Yoed Nir – Into the Dark (cello, dari "makin salah" sampai jeda), senyap di jeda.
 - Hasil: `VIDEO/out/SULUNG-Ep12-musik-FINAL.mp4` dan `SULUNG-Ep12-tanpa-musik-FINAL.mp4`.
 
+**Video SULUNG Part 13 v3 draf v1 (11 Des 2026, nunggu dinilai user):**
+- Narasi: ElevenLabs akun user, suara Ricky, Generation 1 (41,3 dtk, persis naskah), kredit 6.809 → ±5.980. `BAHAN AUDIO/SULUNG - EPS 13.mp3`; +2,5 dB (0–20), +3 dB (30+), rata ±−23,5 dB.
+- Kode: `VIDEO/src/scenes/Ep13.tsx`, `SULUNG-Ep13-Musik` / `-TanpaMusik`, **43 dtk (1290 frame)**. `V(a)`: +1 dtk hujan doang sebelum "Dan chat itu..." (audio 36,0). Abu dominan (saturasi 0,35), adegan hujan satu-satunya yang berwarna tipis (0,8), abis itu turun ke 0,2. `Motor2D` sekarang boleh tanpa pengendara (`gua` opsional).
+- Adegan: gelap, lampu motor nyala kedip, gua di atas motor diem + asap knalpot, teks besar "GUA TAU ITU SALAH. DARI DETIK PERTAMA." (frame 1) → zoom ke kaki napak (semester 7) → spion + post-it "ngalah / gapapa kok / nggak enakan" lalu pudar → gua & siluet mantan jauh di kabut (tanpa wajah) → close gua, lampu jalan di kacamata → bangku umum, dua siluet berjauhan + garis putus-putus → chat sama dia, dua-duanya disensor → hujan sore nyuci motor, busa, selang, dia ketawa (HA), gua diem → close tetesan hujan di kacamata → gua sendirian di hujan abu → daftar chat di HP basah, satu chat disorot merah → motor nyala lagi (loop).
+- Sound: motor, pop, petik, flashback, ting, detak jantung (rekaman asli `SOUND/`). **Nggak ada suara hujan di `SOUND/`**, jadi adegan hujan tanpa suara hujan (nunggu user kasih rekaman kalau mau). Musik Shorts: Happily Ever After tipis pas hujan, Into the Dark dari "ketawa orang yang nggak tau apa-apa" sampai jeda.
+- Hasil: `VIDEO/out/SULUNG-Ep13-musik-FINAL.mp4` dan `SULUNG-Ep13-tanpa-musik-FINAL.mp4`.
+
 **Backup GitHub (8 Des 2026):** proyek ini repo git, remote `origin` = `robbycn0707/Akun-Muriz` (private), branch `main`. Auto-push jalan lewat Stop hook global (`~/.claude/hooks/auto-push.ps1`) tiap Claude selesai jawab, cuma kalau ada file `.autopush` di root. **Nggak ikut di-push** (`.gitignore`): foto asli `KARAKTER/*.jpeg`, `SOUND/`, `REFERENSI/`, `BAHAN AUDIO/`, `VIDEO/node_modules/`, `VIDEO/out/`, semua mp3/mp4/wav/m4a. `BAHAN-CERITA/` (isinya pribadi) ikut ke repo private. `VIDEO/.git` bawaan Remotion (kosong) diganti nama jadi `VIDEO/.git-bawaan-remotion`. Riwayat kerja ringkas ada di `CATATAN.md`. Matiin auto-push: hapus `.autopush`.
 
 **Urutan kerja berikutnya:**
