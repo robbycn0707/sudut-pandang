@@ -28,7 +28,7 @@ EPS = [
     dict(n="07", bab="Anak pertama juga anak", keep=[(0, 4.05), (5.05, 17.2), (19.3, 33.3)], beku=33.05, ekor=X + KARTU_TUTUP),
 ]
 
-fr = lambda t: int(round(t * FPS))          # detik -> frame
+fr = lambda t: int(t * FPS + 0.5)            # detik -> frame (pembulatan biasa, bukan ke genap)
 tf = lambda t: fr(t) / FPS                   # dibulatin ke frame
 sm = lambda t: int(round(t * SR))            # detik -> sampel
 
@@ -147,7 +147,7 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar",
 # loudnorm 2 pass ke -14 LUFS
 r = subprocess.run(["ffmpeg", "-hide_banner", "-i", mentah, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
                    capture_output=True, text=True)
-js = json.loads(r.stderr[r.stderr.rfind("{"):])
+s_ = r.stderr[r.stderr.rfind("{"):]; js = json.loads(s_[: s_.find("}") + 1])
 audio = os.path.join(K, "audio-final.wav")
 run(["ffmpeg", "-v", "error", "-y", "-i", mentah, "-af",
      f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,aresample={SR}",
