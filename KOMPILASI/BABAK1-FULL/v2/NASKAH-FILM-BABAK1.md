@@ -1,7 +1,7 @@
 # SULUNG – RUMAH · Naskah Film Utuh (draf v1)
 
 > Satu video horizontal 16:9 dari bahan Part 1–7. Durasinya ±6 menit.
-> Ditulis 12 Des 2026. **Masih draf, tunggu OK lu sebelum masuk produksi.**
+> Ditulis 12 Des 2026. **Keputusan user 12 Des:** suara Opsi 1 (rekaman lama + 6 kalimat baru), hook A, Mama cerita bengkel beneran pas malam sebelum berangkat, penutup "...dan gua belum selesai cerita." dipakai sekali di paling akhir.
 
 Kode sumber narasi:
 - **[ADA Px a–b]**: kalimat udah ada di rekaman narasi Part x, di detik a–b (`BAHAN AUDIO/`).
@@ -59,7 +59,7 @@ Kolom "Visual" udah ditulis buat layar lebar 16:9.
 | 4 | Tapi gua nggak tau... sebenernya gua bawa apa dari rumah ini. | [BARU] [USULAN] | Gua duduk di samping koper, liat sekeliling kamar. Kamera mundur pelan. | Senyap |
 | — | Kartu judul **SULUNG — RUMAH** | — | Kertas krem, tulisan tangan. | Pensil menggores |
 
-[TANYA] Mama cerita soal bengkel itu beneran malam sebelum berangkat, atau beberapa hari sebelumnya? Kalau bukan malam terakhir, baris 3 diganti "Hari itu koper gua udah setengah penuh."
+Dikonfirmasi user: Mama cerita soal bengkel beneran pas malam sebelum berangkat.
 
 ### BAGIAN 1 · Rumah yang rame (±0:30–1:50)
 
@@ -129,7 +129,7 @@ Kolom "Visual" udah ditulis buat layar lebar 16:9.
 | 51 | Gua bawa suara Mama jam sepuluh malam. Bau oli bengkel Ayah. Empat adik yang belum sempet gua kenal beneran. | [BARU] [USULAN] | Tiap frasa jadi kenangan kecil yang melayang dari koper: jam dinding, kaleng oli, 4 kartu adik. | Callback tiap SFX: detak jam, desis las, kartu |
 | 52 | Dan satu kebiasaan: ngalah duluan. | [BARU] [USULAN] | Bungkus pisang crispy kosong melayang paling terakhir. Gua senyum. | |
 | 53 | Itu rumah gua. Tempat gua belajar ngalah duluan. | [ADA P7 27,5–32,2 kira-kira] | Kamera mundur: kos Jakarta melebur jadi rumah di sore keemasan, 7 orang di teras. | Musik penuh |
-| 54 | ...dan gua belum selesai cerita. | [ADA P1 41,7–43,3] (opsional) | Lampu rumah nyala satu-satu, lalu kartu penutup. | Pensil |
+| 54 | ...dan gua belum selesai cerita. | [ADA P1 41,7–43,3] (dipakai, cuma di sini) | Lampu rumah nyala satu-satu, lalu kartu penutup. | Pensil |
 | — | Kartu penutup: "Babak 2 · Dia — subscribe biar nggak ketinggalan." | — | | |
 
 **Total narasi baru: 6 kalimat, ±330 karakter.** Sisanya (±90%) pakai rekaman yang udah ada.
